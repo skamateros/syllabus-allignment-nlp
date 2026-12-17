@@ -7,8 +7,10 @@ import pandas as pd
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-CSV_PATH = "../data/interim/SU_filtered.csv"
-OUTPUT_PATH = os.path.expanduser("../data/processed/extracted.jsonl")
+from config import *
+
+CSV_PATH = INTERIM_DIR / "SU_filtered.csv"
+OUTPUT_PATH = PROCESSED_DIR / "extracted.jsonl"
 MODEL_ID = "Qwen/Qwen3-4B"
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")

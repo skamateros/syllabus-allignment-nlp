@@ -3,10 +3,13 @@ import pandas as pd
 from rapidfuzz import fuzz
 from rapidfuzz.distance import Levenshtein
 
+from config import *
+
 THRESHOLD = 85  # fuzzy score (0-100) needed to count an outcome as "fuzzy" instead of "missing"
 
-extracted = pd.read_json("../data/processed/extracted.jsonl", lines=True, dtype={"id": str})
-df = pd.read_csv("../data/interim/SU_filtered.csv", delimiter=";", dtype={"identifier": str})
+extracted = pd.read_json(PROCESSED_DIR / "llm" / "extracted.jsonl", lines=True, dtype={"id": str})
+df = pd.read_csv(INTERIM_DIR / "SU_filtered.csv", delimiter=";", dtype={"identifier": str})
+OUTPUT_PATH = REPORTS_DIR / "validation_report.csv"
 
 def norm(s):
     return re.sub(r"\s+", " ", s).strip().lower()
@@ -53,7 +56,7 @@ for _, row in extracted.iterrows():
         })
 
 report_df = pd.DataFrame(report)
-report_df.to_csv("../reports/validation_report.csv", sep=";", index=False)
+report_df.to_csv(OUTPUT_PATH, sep=";", index=False)
 
 # summary: share of outcomes per status
 total = len(report_df)

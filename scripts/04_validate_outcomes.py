@@ -5,11 +5,18 @@ from rapidfuzz.distance import Levenshtein
 
 from config import *
 
+import argparse
+
+parser = argparse.ArgumentParser()
+parser.add_argument("--extraction", required=True, choices=['llm', 'heuristic'])
+args = parser.parse_args()
+extraction = args.extraction
+
 THRESHOLD = 85  # fuzzy score (0-100) needed to count an outcome as "fuzzy" instead of "missing"
 
-extracted = pd.read_json(PROCESSED_DIR / "llm" / "extracted.jsonl", lines=True, dtype={"id": str})
+extracted = pd.read_json(PROCESSED_DIR / extraction / "extracted.jsonl", lines=True, dtype={"id": str})
 df = pd.read_csv(INTERIM_DIR / "SU_filtered.csv", delimiter=";", dtype={"identifier": str})
-OUTPUT_PATH = REPORTS_DIR / "validation_report.csv"
+OUTPUT_PATH = REPORTS_DIR / f"{extraction}_validation_report.csv"
 
 def norm(s):
     return re.sub(r"\s+", " ", s).strip().lower()

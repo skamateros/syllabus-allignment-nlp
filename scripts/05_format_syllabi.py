@@ -3,9 +3,16 @@ import json
 
 from config import *
 
+import argparse
+
+parser = argparse.ArgumentParser()
+parser.add_argument("--extraction", required=True, choices=['llm', 'heuristic'])
+args = parser.parse_args()
+extraction = args.extraction
+
 CSV_PATH = INTERIM_DIR / "SU_filtered.csv"
-EXTRACTED_PATH = PROCESSED_DIR / "llm" / "extracted.jsonl"
-OUTPUT_PATH = PROCESSED_DIR / "llm" / "formatted.json"
+EXTRACTED_PATH = PROCESSED_DIR / extraction / "extracted.jsonl"
+OUTPUT_PATH = PROCESSED_DIR / extraction / "formatted.json"
 
 CSV_FIELDS = {
     "Department": "department_number",

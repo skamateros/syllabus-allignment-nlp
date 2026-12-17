@@ -24,7 +24,13 @@ def get_sentences(text):
     for i, abbr in enumerate(abbreviations):
         placeholder = f"__ABBR_{i}__"
         placeholder_map[placeholder] = abbr
-        text = text.replace(abbr, placeholder)
+
+        text = re.sub(
+            re.escape(abbr),
+            placeholder,
+            text,
+            flags=re.IGNORECASE
+        )
 
     sentences = re.split(r'(?<!\b[a-zA-Z]\.)(?<!\b\d\.)(?<=[.!?])\s+', text)
 

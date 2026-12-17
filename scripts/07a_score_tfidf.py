@@ -16,7 +16,7 @@ def main():
     args = parser.parse_args()
     extraction = args.extraction
 
-    with open(PROCESSED_DIR / extraction / "formatted.json", 'r') as f:
+    with open(PROCESSED_DIR / extraction / "lemmatized.json", 'r') as f:
         corpus = json.load(f)
 
     # Fit on all content chunks and all ILOs

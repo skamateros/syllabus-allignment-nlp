@@ -11,7 +11,6 @@ from config import *
 
 CSV_PATH = INTERIM_DIR / "SU_filtered.csv"
 OUTPUT_PATH = PROCESSED_DIR / "extracted.jsonl"
-MODEL_ID = "Qwen/Qwen3-4B"
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 print(f"using device: {device}")
@@ -60,12 +59,12 @@ if os.path.exists(OUTPUT_PATH):
 
 with open(OUTPUT_PATH, "a", encoding="utf-8") as f:
     for _, row in tqdm(df.iterrows(), total = len(df)):
-        doc_id = str(row["identifier"])
-        if doc_id in done:
+        course_id = str(row["identifier"])
+        if course_id in done:
             continue
         try:
             outcomes = extract_outcomes(str(row["objectives"]))
         except Exception:
             outcomes = None
-        f.write(json.dumps({"id": doc_id, "outcomes": outcomes}, ensure_ascii=False) + "\n")
+        f.write(json.dumps({"id": course_id, "outcomes": outcomes}, ensure_ascii=False) + "\n")
         f.flush()

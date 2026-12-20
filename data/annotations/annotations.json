@@ -1,0 +1,206 @@
+{
+  "Course-list": [
+    {
+      "Department": "130",
+      "CourseCode": "US271F",
+      "CourseTitle": "Svenska och didaktik i förskoleklass och årskurs 1-6, I - Svenskämnet och språkstruktur",
+      "CourseContent": "I kursen behandlas svenskämnets roll i skola och samhälle. Styrdokument och läromedel diskuteras utifrån literacyperspektiv och med beaktande av elevers varierande språkbakgrund. Centrala drag i svenska språkets fonologi, stavning, morfologi och syntax i relation till undervisning i svenskämnet behandlas liksom analys av elevtexter utifrån språkdidaktiska och språkvetenskapliga perspektiv. I kursen ingår även att läsa och diskutera skönlitteratur för barn. Kommunikation i akademiska och för professionen relevanta sammanhang tas upp i kursen.",
+      "ILO-list-sv": [
+        "diskutera svenskämnets roll i skola och samhälle",
+        "diskutera styrdokument och läromedel utifrån ett literacyperspektiv",
+        "redogöra för viktiga egenskaper hos svenskans fonologiska system och principerna bakom svenskans stavningsregler",
+        "redogöra för viktiga drag i svenskans morfologi och syntax",
+        "utföra elementära analyser av elevtexter utifrån språkdidaktiska och språkvetenskapliga perspektiv",
+        "diskutera hur skönlitteratur för barn kan användas i undervisningen",
+        "visa akademisk och för professionen adekvat kommunikativ förmåga"
+      ],
+      "ILO-relation": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "Department": "318",
+      "CourseCode": "UB201A",
+      "CourseTitle": "Individens utveckling och socialisation",
+      "CourseContent": "Kursen fokuserar huvudsakligen barns och ungas utveckling och socialisation, barnperspektiv samt barns perspektiv inom området barn- och ungdomsvetenskap. Under kursen granskas kunskapsutvecklingen inom området kritiskt, dels självständigt, dels tillsammans med andra, utifrån egna och andras erfarenheter samt relevant forskning.   I kursen bearbetas en fallbeskrivning med hjälp av olika teoretiska begrepp och perspektiv. Studenterna får även lära sig om och träna på deltagande observation som forskningsmetod. Den verksamhetsförlagda utbildningen  innefattar observationer.",
+      "ILO-list-sv": [
+        "beskriva, jämföra och kritiskt granska olika vetenskapliga begrepp, teorier och perspektiv på individens utveckling och socialisation och därvid särskilt beakta barns och ungdomars egna perspektiv",
+        "diskutera konsekvenserna av att utgå från olika vetenskapliga perspektiv",
+        "planera och genomföra en mindre observationsstudie av barns och ungdomars vardag i förskola/skola/fritidshem",
+        "beskriva och diskutera metodfrågor med fokus på deltagande observation, samt",
+        "visa förmåga att använda digitala verktyg i den pedagogiska verksamheten"
+      ],
+      "ILO-relation": [
+        2,
+        1,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "Department": "308",
+      "CourseCode": "PSPR41",
+      "CourseTitle": "Familjens psykologi",
+      "CourseContent": "Kursen utgör en teoretisk fördjupning inom psykologisk utredning och behandling av barn och ungdomar med särskilt fokus på olika aspekter av familjen som en viktig kontext för den aktuella åldersgruppen. Betydelsen av familjen som kontext för barn och unga belyses genom olika undervisningsmoment, till exempel genom arbete med fall i utredning och behandling och föreläsning om våld i familjen. Kursen ger fördjupade kunskaper av relevans för det framtida yrkesarbetet som psykolog.",
+      "ILO-list-sv": [
+        "redovisa fördjupade kunskaper och färdigheter inom psykologisk utredning och behandling av barn och unga med särskilt fokus på familjen som kontext",
+        "redovisa och värdera aktuell forskning kring familjen som kontext i relation till utredning och behandling av barn och unga",
+        "kritisk reflektera över kunskapens bidrag till fältet dels inom forskning men också avseende terapeutisk behandling och klinisk utredning",
+        "visa förståelse av specifika begrepp inom området"
+      ],
+      "ILO-relation": [
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "Department": "460",
+      "CourseCode": "BL2031",
+      "CourseTitle": "Organismernas mångfald och evolution",
+      "CourseContent": "a. Kursen behandlar livets uppkomst och utveckling samt de viktigaste organismgruppernas byggnad, levnadssätt, mångfald och fylogeni. Kursen behandlar även de viktigaste evolutionära processerna som ligger till grund för organismernas mångfald och fylogeni samt hur vår förståelse av dessa processer har ändrats genom tiden.  De flesta organismgrupper behandlas på kursen men delkurserna kallas av praktiska skäl för ”botanik” respektive ”zoologi”.     b. Kursen består av följande delar: • Del 1, Botanik (Botany), 7,5 hp • Del 2, Zoologi (Zoology), 6 hp • Del 3, Evolutionsteori (Evolutionary Theory) 1,5 hp",
+      "ILO-list-sv": [
+        "kunna redogöra för de viktigaste organismgrupperna, inklusive deras byggnad, levnadssätt, mångfald och fylogeni (del 1, 2)",
+        "kunna redogöra för organismernas historia på jorden (del 1, 2, 3)",
+        "kunna redogöra för de viktigaste evolutionära processerna samt tolka och förstå vikten av fylogenier (del 3)",
+        "kunna mikroskopera (del 1, 2) och dissekera (del 2)"
+      ],
+      "ILO-relation": [
+        2,
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "Department": "104",
+      "CourseCode": "HI2902",
+      "CourseTitle": "Historia: Fördjupad temakurs för utbytesstudenter II",
+      "CourseContent": "Kursen ger fördjupade kunskaper om några utvalda historiska problemområden. Den studerande väljer en tematiskt inriktad kurs inom ett historiskt problemområde, t.ex. politisk och ekonomisk utveckling, social utveckling eller kulturell utveckling. Till varje tema finns en utarbetad litteraturlista. I kursen får den studerande fördjupade kunskaper inom kursens tematik och inblickar i aktuella forskningsrön och forskningsfrågor.  För information om de valbara tematiska fördjupningsområdena under aktuell termin hänvisas till kurssidan på Athena: athena.su.se. Informationen finns tillgänglig senast en månad före kursstart.",
+      "ILO-list-sv": [
+        "ha förvärvat fördjupade kunskaper om den valda tidsperioden och området",
+        "kunna muntligen och skriftligen redogöra för, analysera och diskutera problemområden och historiska frågor utifrån vetenskaplig litteratur"
+      ],
+      "ILO-relation": [
+        2,
+        2
+      ]
+    },
+    {
+      "Department": "172",
+      "CourseCode": "JKB442",
+      "CourseTitle": "Koreanska IV",
+      "CourseContent": "Kursen befäster och fördjupar kunskaperna i det nutida koreanska språket samt gör de studerande förtrogna med sådana koreanska och västerländska handböcker som är viktiga hjälpmedel för studier av olika aspekter av det nutida Koreas kultur och samhälle.  Kursen består av följande delar:  - Läsfärdighet 1, 7,5 hp  Delkursen befäster och fördjupar kunskaperna i koreansk grammatik samt övar upp textläsningsförmågan. Den består av textläsning som omfattar grammatisk analys och textanalys.  - Läsfärdighet 2, 7,5 hp  Med utgångspunkt i delkursen Läsfärdighet 1 befäster och fördjupar Läsfärdighet 2 ytterligare kunskaperna i koreansk grammatik och övar upp textläsningsförmågan. Den består av textläsning som omfattar grammatisk analys och textanalys.  - Praktisk språkfärdighet 4, 7,5 hp  Delkursen befäster och fördjupar studenternas hörförståelse liksom kunskaper i talad koreanska om bekanta samhällsrelaterade ämnen på medelnivå. Studenterna tränar också på att skriva förklarande texter med förståelse för deras funktioner.",
+      "ILO-list-sv": [
+        "analysera koreansk grammatik",
+        "läsa och analysera koreansk sakprosa",
+        "analysera koreansk grammatik på en fördjupad nivå",
+        "läsa och analysera mer avancerad koreansk sakprosa",
+        "läsa, förstå samt skriva förklarande texter om allmänna samhällsrelaterade frågor",
+        "redogöra för skillnaderna mellan talade och skrivna texter"
+      ],
+      "ILO-relation": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ]
+    },
+    {
+      "Department": "220",
+      "CourseCode": "JU70FF",
+      "CourseTitle": "Etik för jurister",
+      "CourseContent": "Den övergripande målsättningen med kursen är att ge yrkesverksamma jurister och juris studerande på avancerad nivå en överblick över vissa centrala delar av ämnet etik och en ökad förståelse för det etiska arbetssättet och etikens funktion i samhället, men även som ett instrument för liksom en position i juristens praktiska arbete.  Kursen ger en etisk allmänbildning och orientering i yrkeslivet för jurister, och utgör samtidigt en ytterligare god grund för studier i juridik. Kursen inleds med en orientering i etikens principer och strukturer och grundläggande källor, med relevans för jurister.",
+      "ILO-list-sv": [
+        "visa kunskap i och förståelse för etiken och etiska ställningstaganden",
+        "visa kunskap i och förståelse för etiska positioner",
+        "visa kännedom om etiken som grundläggande faktor i samhällslivet och",
+        "visa kännedom om etiken som grundläggande faktor i affärslivet",
+        "visa förmåga att med hjälp av relevanta etiska positioner lösa etiska problem inom kursens sakområde",
+        "visa förmåga att självständigt analysera etiska frågeställningar och argumentation och",
+        "självständigt planera och genomföra en arbetsuppgift inom givna tidsramar",
+        "bedöma juridiska frågeställningar med hänsyn till etiska frågor"
+      ],
+      "ILO-relation": [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        0,
+        2
+      ]
+    },
+    {
+      "Department": "403",
+      "CourseCode": "MM7032",
+      "CourseTitle": "Spektralgeometri för grafer",
+      "CourseContent": "Kursen ger en introduktion till geometrin av metriska grafer och deras spektrala egenskaper.  Specifikt innehåll: Metrisk graf som singulär mångfald, differentialoperatorer på grafer, karakteristiska ekvationen och spektrum, kirurgi av grafer, Laplace-operatorn på metriska grafer, spårformeln, topologi och spektrum, reducerbarhet av sekulära polynom, diofantisk analys och spektrumets aritmetiska struktur, nästan periodiska funktioner och Ambarstumians satser, introduktion till inversa problem, stabila polynom och kristallina mått.",
+      "ILO-list-sv": [
+        "formulera och bevisa grundläggande satser om Laplacianer på metriska grafer",
+        "analysera spektrums beteende vid enkla förändringar av grafer",
+        "analysera reducerbarhet av polynom i flera variabler",
+        "analysera spektrums aritmetiska egenskaper"
+      ],
+      "ILO-relation": [
+        2,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "Department": "312",
+      "CourseCode": "AKA131",
+      "CourseTitle": "Kriminologins kontroverser",
+      "CourseContent": "Den kriminologiska disciplinen har sedan begynnelsen präglats av en serie spänningar, eller kontroverser, som berör flera av ämnets centrala frågor: Vad är brott? Var återfinns brottslighetens ursprung, är det i individen eller i miljön? Hur bör kriminologisk forskning bedrivas? Kan kriminologin vara värdeneutral, och om den kan vara det – bör den vara det? Hur bör samhället förhålla sig till brottsligheten, och vad är kriminologins – och kriminologens – roll i den diskussionen?   I denna kurs möter studenten kriminologin som ett ständigt spänningsfält, där avgörande frågor om brott, avvikelse och dess reaktioner blir placerade i sin historiska kontext men också koncentrerade till samtiden. Genom att undersöka en uppsättning av kriminologins centrala spörsmål, syftar kursen till att ge studenten en djupare förståelse för kriminologins utveckling och var ämnet befinner sig idag. Kursen har också en självreflexiv dimension, där studentens eget förhållningssätt gentemot kriminologins kontroverser belyses, diskuteras och utvecklas.",
+      "ILO-list-sv": [
+        "Beskriva och diskutera centrala kontroverser inom den kriminologiska disciplinen, inklusive deras kontexter och möjlighetsvillkor.",
+        "Jämföra och pröva de olika positionerna inom varje kontrovers.",
+        "Analysera och kritiskt granska varje positions teoretiska anspråk och empiriska bakgrund.",
+        "Syntetisera kursens innehåll i en utveckling och fördjupning av studentens eget perspektiv på kriminologin som ämne, och kriminologen som gestalt."
+      ],
+      "ILO-relation": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "Department": "323",
+      "CourseCode": "ML271N",
+      "CourseTitle": "Skalbar och ansvarsfull AI i organisationer",
+      "CourseContent": "Kursens övergripande mål är att ge studenten kunskap och verktyg för att resonera kring ansvarsfull AI i ett organisatoriskt sammanhang.  Kursen behandlar etiska aspekter kring ansvarsfull AI ur både designers och användares perspektiv. Kursen behandlar även integritetsfrågor samt strategier och integritetsbevarande mekanismer för att följa juridiska regelverk. Ett annat viktigt ämne är att identifiera och hantera bias i algoritmer och data.  Kursen omfattar även användningen av AI i ett organisatoriskt sammanhang, inklusive att identifiera och ta itu med utmaningar när man implementerar AI i organisationen. För att framgångsrikt implementera AI i organisationer krävs processtöd för identifiering av lämpliga tillämpningsområden, utformning och implementering av skalbara lösningar, men även för driftsättning samt kontinuerlig övervakning och underhåll av till exempel maskininlärningsmodeller.",
+      "ILO-list-sv": [
+        "beskriva utmaningarna och möjligheterna med att implementera AI i organisationer",
+        "beskriva och tillämpa processer för att implementera AI i organisationer",
+        "beskriva och analysera ansvarsfull AI ur både designer- och användarperspektiv",
+        "identifiera etiska hinder och integritetsaspekter vid implementering av AI i organisationer",
+        "föreslå strategier för att följa juridiska regelverk vid databehandling",
+        "beskriva strategier för att identifiera och motverka bias i data och algoritmer",
+        "identifiera och tillämpa lämpliga skalbara tekniker utformade för massiva datamängder, t.ex. genom analys av strömmande data eller grafdata"
+      ],
+      "ILO-relation": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1
+      ]
+    }
+  ]
+}

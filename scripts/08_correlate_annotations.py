@@ -1,5 +1,6 @@
 # Run as such:
 # python3 correlation.py {pearsonr/spearmanr} {similarities_file} {corpus_annotated_file}
+# python3 scripts/08_correlate_annotations.py spearmanr data/processed/llm/sbert_similarities.json data/annotations/annotations.json
 
 from sys import argv
 from scipy.stats import spearmanr, pearsonr

@@ -28,20 +28,18 @@ model = AutoModelForCausalLM.from_pretrained(JUDGE_MODEL_ID, torch_dtype=torch.f
 model.to(device)
 
 SYSTEM_PROMPT = """You are a human evaluator of university course syllabi. \
-Your job is to assess the extent to which the course contents reflect the \
-learning outcomes of each course.
+Your job is to assess the extent to which each learning outcome aligns with \
+the course contents.
 
 Rules:
-- Assign a score using a scale 0 - 1. Use up to 3 decimal points. A score of 1 \
-would mean that the learning outcome is perfectly aligned with the course contents, \
-0.5 would mean that the learning outcome is partially reflected in the course contents, \
-and a score of 0 would mean that the learning outcome is completely irrelevant.
-- Indicate the chunk of the course contents that justifies the given score.
-- Copy the chunk exactly as written. Do not alter the text in any way.
-- If the learning outcome is not reflected in the course contents, return an empty string for the chunk.
+- Use a three-point scale (0, 1, 2) based on the following criteria:
+0. No alignment between the learning outcome and the course content.
+1. Partial or implicit alignment between the learning outcome and the course content.
+2. Full and explicit alignment between the learning outcome and the course content.
+- Do not assign any numbers outside of that range.
 
 Respond with JSON only, in exactly this format:
-{"score": 0.5, "chunk": "..."}"""
+{"score": 1}"""
 
 def score_outcome(text):
     messages = [
@@ -88,17 +86,16 @@ for i, course in enumerate(tqdm(corpus["Course-list"], total = len(corpus["Cours
         try:
             response = score_outcome(prompt)
             score = float(response["score"])
-            if not 0 <= score <= 1:
+            if not score in [0, 1, 2]:
                 raise ValueError(f"Score {score} is out of bounds for outcome: {outcome}")
         
         except Exception as e:
             tqdm.write(f"{course_id} : {type(e).__name__} : {e}")
-            response = {"score": None, "chunk": None}
+            response = {"score": None}
 
         output[course_id]["outcomes"].append({
                         "outcome": outcome,
-                        "max_similarity": response["score"],
-                        "matched_chunk": response["chunk"]
+                        "max_similarity": response["score"]
                     })
 
     if i % 25 == 0:

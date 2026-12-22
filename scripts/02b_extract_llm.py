@@ -42,7 +42,14 @@ def extract_outcomes(text):
         messages, tokenize=False, add_generation_prompt=True, enable_thinking=False
     )
     inputs = tokenizer(prompt, return_tensors="pt").to(device)
-    output = model.generate(**inputs, max_new_tokens=768, do_sample=False)
+
+    try:
+        output = model.generate(**inputs, max_new_tokens=4000, do_sample=False)
+    except torch.cuda.OutOfMemoryError:
+        print("Out of GPU memory during generation")
+        torch.cuda.empty_cache()
+        raise
+
     reply = tokenizer.decode(
         output[0][inputs["input_ids"].shape[1]:], skip_special_tokens=True
     )
@@ -64,7 +71,8 @@ with open(OUTPUT_PATH, "a", encoding="utf-8") as f:
             continue
         try:
             outcomes = extract_outcomes(str(row["objectives"]))
-        except Exception:
+        except Exception as e:
+            print(f"Error occurred while processing course {course_id}: {e}")
             outcomes = None
         f.write(json.dumps({"id": course_id, "outcomes": outcomes}, ensure_ascii=False) + "\n")
         f.flush()

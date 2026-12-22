@@ -10,7 +10,7 @@ parser.add_argument("--extraction", required=True, choices=['llm', 'heuristic'])
 args = parser.parse_args()
 extraction = args.extraction
 
-extracted = pd.read_json( PROCESSED_DIR / extraction / "extracted.jsonl", lines=True)
+extracted = pd.read_json( PROCESSED_DIR / extraction / "extracted_with_null.jsonl", lines=True)
 
 removed = 0
 with open(PROCESSED_DIR / extraction / "extracted.jsonl", "w", encoding="utf-8") as f:

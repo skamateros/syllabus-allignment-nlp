@@ -1,0 +1,709 @@
+{
+  "Course-list": [
+    {
+      "Department": "220",
+      "CourseCode": "JU369B",
+      "CourseTitle": "Skadeståndsrätt",
+      "CourseContent": "Specialkursen i skadeståndsrätt är en kurs på avancerad nivå inom ramen för Juristprogrammet. Den övergripande målsättningen med kursen är att ge studenten såväl breda som fördjupade kunskaper i skadeståndsrätt med emfas på utomobligatorisk skadeståndsrätt. Kursen syftar bland annat till att ge studenten ingående kunskap och förståelse för skadeståndsrättens särskilda beståndsdelar och systematik. Förutom studier av skadeståndsrättens begrepp och principer kommer undervisningen också att ge utrymme åt skadeståndsrättsliga frågor och problem som aktualiseras i rättsutvecklingen på området. Syftet är att studenten självständigt ska kunna förstå, analysera och hitta lösningar på skadeståndsrättsliga problem, såväl i en traditionell kontext som i nya rättsmiljöer. Under kursen läggs särskild vikt vid kritisk analys av rättskällorna, och då särskilt rättsfallen. Vidare diskuteras skade-ståndsrättens roll i det omgivande samhället samt dess vetenskapliga grund.",
+      "ILO-list-sv": [
+        "visa fördjupad kunskap om och förståelse för skadeståndsrättens begrepp och principer",
+        "visa fördjupad kunskap om och förståelse för skadeståndsrättens struktur och systematik samt",
+        "visa fördjupad kunskap om och förståelse för skadeståndsrättens centrala delar",
+        "redogöra för skadeståndsrättsliga problem och med stöd av rättskällorna föra en fördjupad argumentation utifrån en skadeståndsrättslig systematik och förståelseram samt",
+        "självständigt förbereda och muntligt redovisa en vetenskaplig introduktion till ett skadeståndsrättsligt tema",
+        "visa fördjupad förmåga att på ett metodologiskt korrekt sätt bedöma skadeståndsrättsliga frågeställningar mot bakgrund av samhället i övrigt samt",
+        "utvärdera den skadeståndsrättsliga materien utifrån en vetenskaplig kritisk analys"
+      ]
+    },
+    {
+      "Department": "158",
+      "CourseCode": "BAL960",
+      "CourseTitle": "Baltiska språk - masterkurs",
+      "CourseContent": "I kursen skrivs inom masterprogrammet i litteraturvetenskap ett examensarbete på lettiska, litauiska, svenska, engelska eller tyska över ett litteraturvetenskapligt ämne och inom masterprogrammet i språkvetenskap ett examensarbete på lettiska, litauiska, svenska, engelska eller tyska över ett språkvetenskapligt ämne.  Kursen är användbar för alla yrken och anställningar där mycket avancerade kunskaper i och om de baltiska språken, om baltisk litteratur och de baltiska ländernas kultur samt avancerad förmåga i vetenskaplig textproduktion krävs eller är en konkurrensfördel.",
+      "ILO-list-sv": [
+        "kritiskt och systematiskt integrera kunskap och analysera, bedöma och hantera komplexa företeelser, frågeställningar och situationer inom huvudområdet för utbildningen samt visa väsentligt fördjupade kunskaper inom vissa delar av området",
+        "utifrån fördjupad metodkunskap och fördjupad insikt i aktuellt forsknings- och utvecklingsarbete kritiskt, självständigt och kreativt identifiera och formulera frågeställningar samt planera och utifrån fördjupad metodkunskap med adekvata metoder genomföra ett kvalificerat examensarbete inom den givna tidsramen",
+        "i såväl nationella som internationella sammanhang muntligt och skriftligt klart redogöra för och diskutera dina slutsatser och den kunskap och de argument som ligger till grund för dessa",
+        "författa examensarbetet på svenska, engelska, lettiska, litauiska eller tyska med beaktande av den språkliga normen för vetenskaplig textproduktion"
+      ]
+    },
+    {
+      "Department": "402",
+      "CourseCode": "FK8040",
+      "CourseTitle": "Masterclass i strålterapi",
+      "CourseContent": "a. Kursens målgrupp är specialisttjänstgörande läkare i onkologi, men riktar sig också till färdigutbildade onkologer som önskar fortbilda sig inom strålterpi. Kursen består av tre moduler: grundläggande strålningsfysik- och biologi, teknik och praktik inom strålterapi, samt klinisk strålterapi.   Kursen inleds med grundläggande strålningsfysik med fokus på joniserande strålningens växelverkan med materia. Fysikaliska storheter av nyckelkaraktär såsom stopping power och absorberad dos definieras och diskuteras djupgående. Vidare diskuteras jonsierande strålningens växelverkan i biologisk materia med fokus på DNA-skador och dess konsekvenser på cellnivå. Den grundläggande strålningsbiologin övergår sedan i klinisk strålningsbiologi med fokus på effekter i normal- och tumörvävnad vid fraktionerad strålterapi, biologisk effektiv dos (BED), tumour control probability (TCP), och normal tissue complication probability (NTCP).  I den andra modulen behandlas det praktiska förfarandet när en strålterapibehandling planeras, optimeras och utvärderas. Behandlingstekniker inom extern strålbehandling diskuteras, inklusive intensitetsmodulerad strålterapi (IMRT och VMAT), stereotaktisk strålterapi (SBRT och SRS), bildstyrd strålterapi (IGRT), och adaptiv strålterapi (ART). Även proton- och jonterapi diskuteras, samt strålkniven, brachyterapi och nya tekniker som FLASH och gridterapi. I den tredje modulen behandlas utlinjering av target och riskorgan, dosnivåer, och dosrestriktioner från ett kliniskt perspektiv.   Uppföljning av behandling diskuteras med fokus på lokalt tumörrecidiv och toxicitet. Även utformning av kliniska studier diskuteras, inklusive beräkning av urvalsstorlek beroende på frågeställning.",
+      "ILO-list-sv": [
+        "beskriva de fysikaliska grunderna för egenskaperna hos externa och intrakavitära strålfält samt hur de optimeras för strålbehandling",
+        "beskriva de strålningsbiologiska grunderna för tumörers och normala vävnaders strålreaktion samt deras tillämpning för en optimerad strålbehandling, både extern och intrakavitär",
+        "beskriva de tekniker som används inom strålbehandling, hur dessa tillämpas, samt vilka begränsningarna är",
+        "beskriva och tillämpa riktlinjer för att rita target samt för utvärdering och godkännande av behandlingsplaner"
+      ]
+    },
+    {
+      "Department": "318",
+      "CourseCode": "UB203M",
+      "CourseTitle": "Kognitiv neurovetenskap i förskoledidaktik",
+      "CourseContent": "Kursen behandlar kognitiv neurovetenskap i förskoledidaktik. Den syftar till att ge kunskap om kroppens, med särskilt fokus på hjärnan, funktioner hos barn i förskoleåldern. Kursen utgår från forskning inom kognitiv neurovetenskap och kognitionspsykologi samt annan för förskolan relevant forskning.  Kursen syftar till att ge den studerande överblick, kunskap och förståelse för vilken betydelse kognitiv neurovetenskap kan ha för förskoledidaktik, och hur kunskap om hur kroppen inklusive hjärnan fungerar kan påverka förskolans arbetssätt. Kursen syftar också till att utveckla insikt om den kognitiva neurovetenskapens möjligheter och begränsningar, samt att väcka frågor om hur förskoledidaktik kan bidra med nya perspektiv och frågor till forskning om förskolebarns utveckling och lärande.",
+      "ILO-list-sv": [
+        "visa grundläggande kunskap och förståelse om kunskapsområdet kognitiv neurovetenskap",
+        "visa kunskap och förståelse om relationen mellan kognitiv neurovetenskap och förskoledidaktik",
+        "visa förståelse för den vetenskapliga och praktiska betydelsen av kognitiv neurovetenskaplig kunskap för förskoledidaktiskt arbete",
+        "självständigt, utifrån förskoledidaktiska och etiska perspektiv, identifiera och formulera potentiellt nya forskningsfrågor om barns utveckling och lärande i förskolan"
+      ]
+    },
+    {
+      "Department": "304",
+      "CourseCode": "KG1301",
+      "CourseTitle": "Introduktion till kulturgeografi",
+      "CourseContent": "Kursen är en introduktion till kulturgeografi. Kursen tar upp ämnets idéhistoria och framväxt som ett samhällsvetenskapligt ämne. Vidare behandlas grundläggande kulturgeografiska begrepp och metoder. Även grundläggande vetenskapsteori behandlas. Ett samlande tema för kursen är betydelsen av kulturgeografiska perspektiv för att belysa dagens samhälls- och miljöutmaningar. Ett inslag i kursen är generiska färdigheter som akademiskt läsande och skrivande.",
+      "ILO-list-sv": [
+        "översiktligt redogöra för olika perspektiv inom geografiämnet",
+        "definiera kulturgeografiska och grundläggande vetenskapsteoretiska begrepp och använda dem för att reflektera över olika platsers förutsättningar och att göra egna arbeten",
+        "beskriva olika kulturgeografiska metoder och relatera val av metod till olika perspektiv",
+        "formulera forskningsproblem och identifiera behov av ytterligare kunskap"
+      ]
+    },
+    {
+      "Department": "464",
+      "CourseCode": "GG4028",
+      "CourseTitle": "Introduktion till geomikrobiologi",
+      "CourseContent": "Kursen behandlar: • Relevanta grunder i mikrobiologi och mikrobiell metabolism • Litosfären och hydrosfären som mikrobiell livsmiljö • Geomikrobiologi av olika grundämnen • Mikrobiell vittring och biomineralisering • Industriella och miljömässiga tillämpningar av geomikrobiologi (t.ex. biomining, bioremediering, vattenrening) • Mikrober på den tidiga jorden (och kanske på andra planeter!)",
+      "ILO-list-sv": [
+        "Redogöra för grundläggande begrepp inom mikrobiologi",
+        "Redogöra för olika mikrobiella processer som är inblandade i biogeokemiska kretslopp av metaller",
+        "Redogör för hur mikroorganismer påverkar upplösning och utfällning av mineral",
+        "Redogör för hur geomikrobiologiska processer som sker på molekylär skala får långtgående effekter på global nivå",
+        "Redogöra för hur olika geomikrobiologiska processer kan tillämpas inom industrin"
+      ]
+    },
+    {
+      "Department": "431",
+      "CourseCode": "KB7015",
+      "CourseTitle": "Biologiska membraners struktur och dynamik",
+      "CourseContent": "Kursen behandlar membraners tredimensionella struktur och egenskaper, membranproteiners struktur, funktion, expression och biogenes, funktionsstudier av membranproteiner, och transportprocesser över biologiska membraner. Dessutom belyser kursen de senaste årens framsteg inom membranproteinforskningen där bestämning av strukturer har lett till förståelse av grundläggande mekanismer.",
+      "ILO-list-sv": [
+        "förklara biologiska membraners biokemiska och fysikaliska egenskaper",
+        "förklara principer för biogenes och design av membranproteiner",
+        "redogöra för ett antal tekniker som kan användas för studier av  membranproteiner",
+        "förklara principer för membrantransport"
+      ]
+    },
+    {
+      "Department": "463",
+      "CourseCode": "GE4029",
+      "CourseTitle": "Kvartärgeologi och hydrologi",
+      "CourseContent": "a. Kursen behandlar de naturliga och antropogena klimat- och miljöförändringar som skett under kvartärperioden samt jordarterna och deras bildning, klassificering och förekomst, framförallt i ett nordeuropeiskt perspektiv. Vidare behandlas metoder för rekonstruktion av klimat- och miljöförändringar under kvartärperioden. Kursen behandlar även grundläggande begrepp inom hydrologin och ger grundläggande kunskaper om hydrologiska processer och huvudkomponenterna i vattnets kretslopp (t.ex. nederbörd, avdunstning, vattenföring, grundvattenflöde och magasinering). Vattenresursernas betydelse för samhälle och miljö exemplifieras. Under exkursionen besöks lokaler av naturgeografiskt och kvartärgeologiskt intresse och samband i landskapet mellan geologi, geomorfologi, jordarter, hydrologi, klimatutveckling och nedisningshistoria diskuteras.   b. Kursen består av följande delar: Del 1. Kvartärgeologi och naturliga och antropogena klimatförändringar (Quaternary Geology and Natural and Anthropogenic Climate Change) 6 hp Del 2. Hydrologi (Hydrology) 2,5 hp Del 3. Exkursion (Excursion) 1,5 hp",
+      "ILO-list-sv": [
+        "redogöra för naturliga och antropogena orsaker till klimatförändringar under kvartärperioden",
+        "beskriva och förklara huvuddragen i den kvartära utvecklingen samt jordarternas uppkomst och regionala utbredningar i landskapet",
+        "redogöra för kvartärgeologiska analysmetoder",
+        "översiktligt förklara samband mellan geologi, geomorfologi, jordarter, hydrologi samt klimatutveckling i Nordeuropa",
+        "redogöra för grundläggande begrepp och processer inom hydrologin",
+        "analysera valda vattenresursproblem"
+      ]
+    },
+    {
+      "Department": "165",
+      "CourseCode": "ES1UL1",
+      "CourseTitle": "Spanska I - ULV",
+      "CourseContent": "Kursen vänder sig till studenter inom ULV-projektet och har samma innehåll som Spanska I, 30 hp.  I kursen Spanska I förvärvas grundläggande språkfärdighet i det spanska språket genom läsning av både skönlitterära och fackspråkliga texter samt genom skriftliga övningar och träning i muntlig kommunikation. Kursen ger även kunskaper om de spanskspråkiga ländernas kultur, natur och samhällsliv. Den grundläggande grammatiken gås igenom systematiskt.   Kursen består av följande delkurser:  <i>Delkurs 1, Text och litteratur I,  5 hp.</i> I delkursen ingår läsning av enklare spanskspråkig skönlitterär text. Delkursen är en introduktion till textanalys. Viss träning i muntlig framställning sker men främst på skriftlig produktion genom att författa kortare texter på spanska.   <i>Delkurs 2, Text och litteratur II, 5 hp.</i> I delkursen ingår en fördjupad läsning av spanskspråkig skönlitterär text och litteraturkritik. En utökad träning sker i textanalys, med fokus på att träna studenternas förmåga att författa av texter i några olika akademiska genrer på spanska. Studenten får lära sig grundläggande analytiska metoder, litteraturvetenskapliga begrepp samt skrivstrategier.   <i>Delkurs 3, Grammatik, 7.5 hp.</i> Språkvetenskapliga grunder och grammatisk terminologi studeras under kursens första veckor. Kursens huvuddel utgörs av genomgång och systematisk träning av centrala områden i spansk språkstruktur, där viss träning i mediering mellan svenska och spanska är ett inslag.  <i>Delkurs 4, Fonetik och uttal, 5 hp.</i> Delkursen behandlar fonetikens och fonologins centrala begrepp, fonologisk och fonetisk transkription, spanskans ljudsystem och prosodiska egenskaper samt de viktigaste regionala särdragen i uttalet. Uttalet tränas genom praktiska övningar.   <i>Delkurs 5, Den spansktalande världen I: Kultur, samhälle och natur,  3.5 hp.</i> Genom föreläsningar och träning i facktext om den spansktalande världen får studenterna insikt i de särskilda kulturella, samhälleliga och naturliga förutsättningar som finns historiskt och i nutid inom den vittomfattande spanskspråkiga världen. Analys av hur facktext är uppbyggd och hur den skiljer sig från skönlitterär text samt träning i muntlig produktion kring de lästa texterna är huvudingredienser i kursen.    <i>Delkurs 6, Den spansktalande världen II: Kultur, samhälle och natur, 4 hp.</i> Fördjupad facktextläsning som ska anknytas som bakgrund till delkurs 2. Insikt om facklitteraturens förutsättningar gentemot skönlitteraturens retoriska grepp analyseras. Fördjupad träning i muntlig interaktion kring materialet som studeras under kursen.",
+      "ILO-list-sv": [
+        "tillgodogöra sig enklare spanskspråkig litterär text och sakprosa samt redogöra på spanska för dess innehåll",
+        "göra enkla analyser på spanska av litterära texter",
+        "identifiera olika litterära genrer",
+        "redogöra för innehåll spanskspråkig litterär text och sakprosa",
+        "analysera och tolka texter från olika genrer genom att tillämpa grundläggande analytiska begrepp",
+        "på spanska redogöra för litterära grundbegrepp och tillämpa dem i diskussioner om litterära texter från olika delar av den spanskspråkiga världen",
+        "korrekt tillämpa spanskans grundläggande grammatiska strukturer",
+        "redogöra för satsers uppbyggnad och identifiera dess delar och funktioner",
+        "utföra grammatisk analys av yttranden på spanska samt resonera kring strukturella skillnader och likheter mellan spanska och svenska",
+        "redogöra för spanskans ljudstruktur (till exempel fonem, allofoner och prosodiska huvuddrag) med avseende på allmänna drag och regionala särdrag",
+        "kunna identifiera och särskilja olika regionala former av spanska",
+        "uttala spanska på ett för nivån tillfredsställande sätt",
+        "redogöra för grundläggande fonologiska och fonetiska skillnader och likheter mellan spanska och svenska",
+        "redogöra för och resonera kring de särskilda kulturella, samhälleliga och naturliga förhållanden som gäller för den spanskspråkiga världen med utgångspunkt i den lästa facklitteraturen på en för nivån tillfredsställande god spanska",
+        "använda sig av spanskans specifika ordförråd inom kultur, samhällsförhållanden och natur",
+        "referera till relevant spansk facktext samt multimedialt material inom området",
+        "redogöra för och resonera kring relevanta kultur och samhällsfrågor med utgångspunkt från lästa texter muntligt på akademisk spanska",
+        "redogöra för och resonera kring skillnader mellan fiktiv text och faktatext muntligt på akademisk spanska",
+        "redovisa med lämplig begreppsapparat inläst spanskspråkig facktext på ett analytiskt sätt"
+      ]
+    },
+    {
+      "Department": "302",
+      "CourseCode": "FE4221",
+      "CourseTitle": "Strategic Management",
+      "CourseContent": "Nya trender mot ökad globalisering av konkurrens, marknader, produkter och tjänster driver fram ett brådskande behov av att utveckla strategier i nationella och internationella sammanhang. Kursen fokuserar det utmärkande med strategisk ledning av organisationer, och kursens huvudområden kretsar kring kopplingarna mellan strategi, ledning och konkurrenskraft i ett globalt sammanhang. Närmare bestämt ger denna kurs studenterna tillvägagångssätt för att identifiera och fullfölja marknadsmöjligheter globalt, att omsätta lokal och global närvaro i konkurrensfördelar, att odla ett globalt tankesätt och att proaktivt förnya spelets regler.",
+      "ILO-list-sv": [
+        "Beskriva det utmärkande samt nya trender inom strategisk ledning",
+        "Redogöra för de utmaningar omgivningen medverkar till för strategisk ledning av organisationer",
+        "Applicera ramverk och teorier vid strategisk analys av organisatoriska miljöer",
+        "Reflektera över det föränderliga och dynamiska med strategisk ledning i organisationer",
+        "Kritiskt utvärdera centrala teorier inom strategisk ledning",
+        "Analysera affärsscenarier som i många sammanhang avviker från strategisk ledningsteori"
+      ]
+    },
+    {
+      "Department": "106",
+      "CourseCode": "IH5220",
+      "CourseTitle": "Kulturhistoria som teori och metod",
+      "CourseContent": "Kursen behandlar kulturhistoria som ett mångdisciplinärt humanvetenskapligt kunskapsfält. Särskilt fokus ligger på att behandla de teoretiska och metodologiska perspektiv inom fältet som utvecklats under de senaste decennierna. Centrala begrepp som mening, representation, materialitet och praktik behandlas, liksom kulturhistoriens grund i äldre historiska forskningsfrågor. Dessutom presenteras teman som behandlas i aktuell forskning, också vid institutionen, till exempel sinnes- och känslohistoriska problemställningar.",
+      "ILO-list-sv": [
+        "redogöra för grundläggande teoretiska perspektiv och begrepp inom internationell kulturhistorisk forskning",
+        "redogöra för såväl den kulturhistoriska forskningens historiografi som dess aktuella problemställningar",
+        "kritiskt omsätta kulturhistoriska perspektiv i vetenskapliga problemställningar"
+      ]
+    },
+    {
+      "Department": "165",
+      "CourseCode": "KSB908",
+      "CourseTitle": "Latinsk litteratur i översättning: romersk retorik",
+      "CourseContent": "Kursens omfattar en introduktion till och en orientering om retorikens funktion och roll under senrepublik och tidig kejsartid i antikens Rom, samt kunskaper om de författare och texter som ingår i texturvalet och talarnas plats i den antika romerska litteraturen.  I kursen behandlas olika typer av texter med exempel från både den teoretiska retorikens system, som i Rhetorica ad Herennium, och den praktiska retoriken i form av politiska och juridiska tal. Ett representativt urval översatta texter av Cicero, Caesar, Sallustius, Tacitus och Quintilianus kommer att studeras. I genomgången av texterna kommer vikt att läggas vid deras språk och struktur, förhållandet mellan talare och historisk kontext samt de lästa författarnas egenart. Texterna diskuteras och analyseras ur ett stilistiskt, litterärt och historiskt perspektiv.",
+      "ILO-list-sv": [
+        "analysera den retoriska strukturen i en text",
+        "identifiera, namnge och diskutera användningen av de i texterna ingående retoriska figurerna",
+        "analysera ett tal utifrån stilistiskt, litterärt och historiskt perspektiv",
+        "redogöra kortfattat för de lästa författarnas egenart och den historiska kontexten till deras verk"
+      ]
+    },
+    {
+      "Department": "106",
+      "CourseCode": "LVGN07",
+      "CourseTitle": "Mångkulturell barn- och ungdomslitteratur",
+      "CourseContent": "Skönlitteraturen utgör en viktig informationskälla för kunskap om andra människor, kulturer och länder för barn och ungdomar. Kursen behandlar hur det mångkulturella samhället skildras i barn- och ungdomslitteratur, i såväl bild som text, och berör litteraturens roll som kulturförmedlare i en mångkulturell värld. Med utgångspunkt i en svensk kontext diskuteras frågor om litterär kanon, litteraturens översättning och spridning, samt dess identitetsskapande funktion. Idéer om bl.a. mångkulturalism, nationalism och exotism presenteras ur ett historiskt perspektiv och analyseras genom nedslag i såväl svensk som internationell barn- och ungdomslitteratur. Särskild vikt läggs vid frågor om hur etnisk tillhörighet och det främmande behandlas i de litterära texterna.",
+      "ILO-list-sv": [
+        "diskutera och exemplifiera vad mångkulturell barn- och ungdomslitteratur är",
+        "elementärt analysera och kritiskt reflektera över litterära skildringar av olika kulturer",
+        "redogöra för några litterära texters konstnärliga och historiska sammanhang ur ett mångkulturellt perspektiv"
+      ]
+    },
+    {
+      "Department": "302",
+      "CourseCode": "FE3232",
+      "CourseTitle": "Entreprenörskap i samhällsförändring",
+      "CourseContent": "I kursen kommer vi att diskutera och studera den traditionellt vedertagna synen på entreprenörskap men även andra former som fokuserar frågor om hållbar utveckling, som till exempel det socialt, samhälleligt, kulturellt och ekologiskt entreprenörskap och de utmaningar som dessa entreprenörer möter. Dessa entreprenörskapsformer fokuserar inte bara på tillväxt och resultat för att mäta framgång, utan visar att även andra faktorer är lika viktiga som till exempel att hitta nya lösningar för att skapa ett samhälle för allmänhetens bästa, bekämpa fattigdom, bevara kulturarvet och medverka till en övergång för ett mer miljövänligt samhälle.  Kursen fokuserar på omvandlingen från entreprenörskap till entreprenörskapsformer och hur entreprenörskapandet utövas i olika sammanhang. Flera former av entreprenörskap finns idag utvecklade i samhället och som är relaterat till hur individer, organisationer och nationer försöker ändra samhället när det gäller t.ex. sociala och miljömässiga frågor. Studenterna ska förstå dessa olika former av entreprenörskap i förhållande till hur de antas i olika sammanhang. Kursen kommer även att diskutera samspelet mellan entreprenörskap och samhällsförändring, det vill säga i vilken utsträckning entreprenörskap kommer att förändra samhället och vilka delar av entreprenörskap som kommer att upprätthållas eller förändras.  I denna kurs kommer studenterna att göra ett entreprenörsprojekt, där de kommer att skapa lösningar på miljö- eller sociala problem med fokus på samhällsförändring.",
+      "ILO-list-sv": [
+        "Identifiera, beskriva och förklara entreprenörskapsformer i relation till kontext och samhällsförändring",
+        "Känna igen olika entreprenöriella kontexter",
+        "Använda perspektiv från ledarskap och organisationsteorier för att kunna undersöka de utmaningar som finns för ett samhällsförändrande entreprenörskap",
+        "Identifiera entreprenöriella utmaningar samt föreslå lösningar rörande miljö – och sociala problem med fokus på samhällsförändring",
+        "Visa förmåga att planera och utföra ett entreprenörskapsprojekt, både i grupp, individuellt",
+        "Kritiskt analysera och utvärdera olika entreprenörksapsformer i relation till dess kontext"
+      ]
+    },
+    {
+      "Department": "402",
+      "CourseCode": "FK3014",
+      "CourseTitle": "Klassisk fysik",
+      "CourseContent": "Kursen består av fem moment: 1. Mekanik I (Mechanics I) 6 hp 2. Termodynamik (Thermodynamics) 6 hp 3. Mekanik II (Mechanics II) 6 hp 4. Elektromagnetism (Electromagnetism) 7.5 hp 5. Vågrörelselära och optik (Waves and Optics) 4.5 hp  De olika momenten innehåller följande:  Moment 1, Mekanik I: Relativistisk kinematik, rörelse i en, två och tre dimensioner, Newtons lagar, arbete, kinetisk och potentiell energi, rörelsemängd, impuls och kollisioner.    Moment 2, Termodynamik: Grundläggande begrepp inom termodynamiken såsom: värme, arbete, inre energi, temperatur, entropi och fri energi, samt termodynamikens huvudlagar. Grunderna för den statistiska mekaniken inklusive grundläggande kinetisk teori för ideala gaser, Bolzmannnfördelningen och den kanoniska tillståndssumman, samt sambandet mellan den mikroskopiska och den makroskopiska beskrivningen av system med många frihetsgrader.  Moment 3, Mekanik II: Stela kroppars rotation, jämvikt, elasticitet, fluidmekanik, tröghetskrafter, gravitation, periodisk rörelse, relativistisk dynamik.  Moment 4, Elektromagnetism: Elektrisk laddning och elektriska fält, Gauss lag. Elektrisk potential, kapacitans och dielektrika. Ström, resistans och elektromotorisk kraft,  DC-kretsar, magnetism, elektromagnetisk induktion och en introduktion till Maxwells lagar, induktans och AC-kretsar, EM-vågor, Poynting-vektorn.  Moment 5, vågrörelselära och optik: Allmän vågrörelselära, vågekvationen. Transversella och longitudinella vågor. Något om ljudmätning. Plana elektromagnetiska vågor. Något om dipolstrålning. Ljusets reflexion, brytning och dispersion. Geometrisk optik med tillämpningar på några optiska instrument. Fresnels formler. Polarisation, interferens och diffraktion. Gitter och våglängdsmätning.",
+      "ILO-list-sv": [
+        "kunna tolka och beskriva grundläggande mekaniska fenomen med hjälp av kraftbegreppet och Newtons lagar",
+        "kunna lösa grundläggande mekaniska problem med hjälp av Newtons lagar",
+        "kunna redogöra för fenomen i den speciella relativitetsteorin",
+        "kunna bedöma när den klassiska mekaniken är tillämpbar",
+        "kunna redogöra för grundläggande fenomen inom den termiska och kemiska fysiken, samt hur dessa kvalitatitvt kan beskrivas med termodynamik och statistisk mekanik",
+        "kunna behandla den grundläggande termodynamiska begreppsapparaten samt kunna tillämpa den på enkla fysikaliska system",
+        "kunna behandla den grundläggande matematiska formalismen inom den statistiska mekaniken, samt kunna tillämpa den på enkla fysikaliska system",
+        "kunna redogöra för sambandet mellan den mikroskopiska och makroskopiska beskrivningen av system med många frihetsgrader",
+        "kunna redogöra för hur kvaliteten hos olika energiformer beror på dess entropi och den kemiskt-termiska omgivningen, samt konsekvenser av detta för samhällets energiförsörjning",
+        "kunna tolka och beskriva grundläggande mekaniska fenomen gällande rotation av stela kroppar, elasticitet och fluidmekanik",
+        "kunna redogöra för och använda tröghetskrafter",
+        "kunna redogöra för och lösa problem inom gravitation, stela kroppars rotation, periodisk rörelse och relativistisk dynamik",
+        "kunna redogöra för grundläggande elektromagnetiska fenomen",
+        "kunna formulera  och behandla matematiska beskrivningar av såväl grundläggande som tillämpade elektromagnetiska problemställningar",
+        "kunna bedöma när och i hur stor utsträckning den klassiska elektromagnetismens lagar är tillämpbara och hur dessa kan kombineras med andra fysikaliska lagar för att lösa generella fysikaliska problem",
+        "kunna utföra och utvärdera experimentella undersökningar av elektriska och magnetiska fenomen",
+        "kunna redogöra för grundläggande egenskaper hos mekaniska och elektromagnetiska vågor",
+        "kunna formulera uttryck för brytning, reflektion, interferens och diffraktion av elektromagnetiska vågor utifrån grundläggande principer, samt tillämpa dessa i optiska system",
+        "behärska matematiska metoder för beskrivning av den elektromagnetiska vågens polarisation",
+        "kunna utföra, värdera och redogöra för experimentella undersökningar av optiska vågfenomen"
+      ]
+    },
+    {
+      "Department": "302",
+      "CourseCode": "FE9063",
+      "CourseTitle": "Företagsekonomi III Marknadsföring, kurspaket",
+      "CourseContent": "Kursen består av tre obligatoriska delkurser vilka läses i angiven ordning.  1. Fronter i marknadsföringsforskning (Frontiers in Marketing Research), 7,5 hp;  2. Forskningsmetoder i företagsekonomi och marknadsföring (Research Methods in Business Administration and Marketing), 7,5 hp;  3. Examensarbete i företagsekonomi för kandidatexamen (Bachelor’s Degree Thesis in Business Administration), 15 hp.",
+      "ILO-list-sv": [
+        "Redogöra för och kritiskt granska teorier som rör centrala företeelser inom marknadsföring; relatera och förklara centrala teman, teorier och forskningsperspektiv inom området till varandra",
+        "Undersöka problem som rör marknadsföring genom att identifiera relevanta teorier från ämnesområdet; integrera teorier för att analysera och hantera komplexa marknadsföringsproblem",
+        "Kritiskt reflektera över marknadsföring i ett socialt och etiskt sammanhang; formulera hur teorier, modeller och metoder som rör centrala företeelser inom marknadsföring kan tillämpas",
+        "visa insikter i företagsekonomiskt problematiseringsarbete, teoretiska studier och dess tillämpningar, forskningsansatser och metoder",
+        "problematisera företagsekonomisk forskning och/eller praktik",
+        "identifiera, diskutera och motivera olika sätt att använda företagsekonomiska teoribildningar och begrepp",
+        "identifiera, diskutera och motivera olika sätt att tillämpa företagsekonomiska forskningsansatser och metoder",
+        "visa noggrannhet och stringens avseende språkbehandling, vetenskapliga formaliteter och angivna tidsramar",
+        "värdera företagsekonomisk forskning med hänsyn till samhälleliga aspekter",
+        "Självständigt identifiera, utveckla och formulera en i tidigare forskning grundad företagsekonomisk problematik",
+        "Kritiskt diskutera, analysera och tillämpa teoretiska begrepp vid litteraturstudier, problematiseringsarbete och analys av empiriskt material",
+        "Grundligt redogöra för, motivera val av forskningsansats och forskningsmetod",
+        "Visa noggrannhet och stringens vad gäller vetenskaplig akribi, formalia och angivna tidsramar",
+        "Göra ett seriöst försök att producera ett teoretiskt och empiriskt grundat kunskapsbidrag",
+        "Värdera det egna arbetet och dess kunskapsbidrag med hänsyn till vetenskapliga, samhälleliga och etiska aspekter"
+      ]
+    },
+    {
+      "Department": "154",
+      "CourseCode": "TTA513",
+      "CourseTitle": "Tolkning i offentlig sektor I, tigrinska",
+      "CourseContent": "Kursen ger grundläggande teoretisk kunskap om tolkning som social interaktion, som kognitiv process och som praktisk verksamhet. Kursen behandlar olika tolkningstekniker, terminologiarbete och tolkens egen självpresentation på båda tolkspråken. Den studerande skaffar sig viss förtrogenhet med de etiska frågeställningar som är förknippade med tolkning. Kursen ger också praktisk förtrogenhet med grundläggande tolkningstekniker dvs. kort konsekutivtolkning utan anteckningar och simultan viskningstolkning, samt inblick i olika tolksituationer såsom dialogtolkning på plats och distanstolkning. I övningarna tolkas alltid till eller från svenska.  Kursen består av tre obligatoriska delkurser:  Yrkesetik och professionskunskap I, 7,5 hp Delkursen behandlar regelverk och normer för tolkyrket samt de olika tolkningsteknikerna och deras användningsområden. Delkursen belyser tolkyrkets framväxt inom offentlig sektor och etiska dilemman som är typiska för yrket.  Terminologi i praktiken I, 7,5 hp Delkursen ägnas i huvudsak åt praktiska övningar i terminologiarbete för tolkar och ger metodiska och teoretiska insikter i grundläggande terminologilära och terminologiskt arbete. Delkursen ger också förtrogenhet med terminologihjälpmedel för tolkar.  Tolkningsteknik och övningar I och II, 15 hp  Provkod: TEK1, 7,5 hp och TEK2, 7,5 hp Delkursen ägnas i huvudsak åt färdighetsövningar i tolkning mellan svenska och det andra språket genom både kort konsekutivtolkning och simultan viskningstolkning och växling mellan dessa tolkningstekniker, samt tolkning från text till tal. Inom delkursen tränas självpresentation som tolk på båda tolkspråk. Delkursen ger kunskaper i och om tolkning, framför allt dialogtolkning och särskilt tolkning inom socialtjänst- och arbetsmarknadsområdet, hälso- och sjukvård samt migration. I delkursen ingår även grundläggande anteckningsteknik för tolkar samt grundläggande övningar i att beskriva och analysera tolkad interaktion.",
+      "ILO-list-sv": [
+        "redogöra för de huvudsakliga tolkningsteknikernas användningsområden",
+        "diskutera de lagar och regler som styr tolkens arbete och reflektera kring grundläggande tolketiska frågor",
+        "diskutera tolkanvändares olika förväntningar på tolkens uppgift och uppträdande",
+        "redogöra för skillnader mellan att uppfatta/studera språk som system och språk som social handling",
+        "visa grundläggande kunskaper om terminologilära och terminologiarbete",
+        "diskutera och reflektera om olika terminologiskt utmanande situationer",
+        "förbereda terminologilistor inom ett antal specifika områden",
+        "använda terminologiska hjälpmedel som förberedelse inför och stöd under ett tolkuppdrag",
+        "visa förtrogenhet med tolkens självpresentation på båda tolkspråken",
+        "planera och genomföra tolkade samtal inom socialtjänst- och arbetsmarknadsområdet",
+        "använda relevant terminologi och realia inom socialtjänst- och arbetsmarknadsområdet",
+        "analysera tolkad interaktion",
+        "planera och genomföra tolkade samtal inom hälso- och sjukvård samt migration",
+        "använda relevant terminologi och realia inom hälso- och sjukvård samt migration",
+        "analysera tolkad interaktion"
+      ]
+    },
+    {
+      "Department": "106",
+      "CourseCode": "LVGN09",
+      "CourseTitle": "Böcker för barn och ungdom",
+      "CourseContent": "Kursen består av en allmän orientering i barn- och ungdomslitteratur. Den diskuterar hur barn- och ungdomslitteratur definieras och redogör för centrala teman och genrer. Barn- och ungdomslitteraturen placeras in i en historisk och social kontext, och samhällets syn på barn och barndom såsom den avspeglas i skönlitteraturen diskuteras.",
+      "ILO-list-sv": [
+        "identifiera och redogöra för barn- och ungdomslitteraturens utmärkande genrer, teman, motiv och berättartekniska drag",
+        "utföra enklare analyser av prosa och lyrik för barn och ungdom",
+        "diskutera barn- och ungdomslitteratur i ett historiskt och socialt sammanhang"
+      ]
+    },
+    {
+      "Department": "130",
+      "CourseCode": "US170Ä",
+      "CourseTitle": "Undervisning och utveckling, Ämneslärarprogrammet inriktning mot gymnasiet",
+      "CourseContent": "Kursen omfattar tre obligatoriska delar som utifrån vetenskaplighet och beprövad erfarenhet behandlar olika perspektiv på skol- och undervisningsutveckling. Den första delen behandlar vetenskapsteoretiska och forskningsmetodiska frågeställningar som grund för utövande och utveckling av lärarprofessionen. Den andra delen fördjupar ämnesdidaktiska perspektiv med ett särskilt fokus på bedömning och hur denna relaterar till den undervisning som bedrivs. Den tredje delen behandlar utvecklingsarbete och dess betydelse för skolverksamheten.  Kursen består av följande delar:   Del 1: Vetenskapsteori och forskningsmetodik, 5 hp Del 1 ger studenterna fördjupade insikter i centrala vetenskapsteoretiska frågor som rör bland annat hypotesprövning, evidens, tolkning, korrelation och kausalitet. Delen behandlar även relationen mellan vetenskaplig grund och beprövad erfarenhet, utifrån resonemang om forskningens betydelse för utövande och utveckling av lärarprofessionen. Dessutom ger delen grundläggande redskap för att analysera etiska frågor som vetenskapen kan ge upphov till. Lärarstudenterna orienteras om en bredd av vetenskapliga metoder, utifrån att de i sin framtida yrkesutövning själva ska kunna samla in empiriskt material kring sin lärargärning och förmedla kunskap om olika vetenskaper.  Del 2: Ämnesdidaktik - undervisning och bedömning, 7,5 hp  I del 2 fördjupas ämnesdidaktiska perspektiv på undervisning, lärande och bedömning i skolan. Delen har fokus på relationen mellan undervisning, lärande och bedömning samt på individuella och samhälleliga perspektiv på bedömning. Detta behandlas och analyseras utifrån ämnesdidaktiska teorier, teorier om bedömning, läroplansteori samt aktuella styrdokument. Ett annat fokus ligger på bedömningens formativa och summativa funktioner, det vill säga lärares förutsättningar att i undervisningen genomföra en bedömning som främjar elevers lärande i ämnet och en rättssäker betygssättning. I delen fördjupas vidare perspektiv på olika typer av interaktion i undervisningen, inklusive mångkulturella och flerspråkiga dimensioner samt användningen av digitala verktyg, med syftet att främja alla elevers delaktighet och kunskapsutveckling.   Del 3: Utvecklingsarbete, 2,5 hp  Del 3 har fokus på området skolutveckling som en betydande verksamhet inom skola och undervisning och dess relation till vetenskaplig grund och beprövad erfarenhet. Olika ansatser och modeller för lokalt utvecklingsarbete och deras underliggande motiv behandlas och analyseras.",
+      "ILO-list-sv": [
+        "med hjälp av begrepp som hypotesprövning, evidens, tolkning, korrelation och kausalitet analysera och diskutera vetenskapsteoretiska frågor och de etiska utmaningar de kan ge upphov till",
+        "med hjälp av ovanstående begrepp självständigt och kritiskt diskutera relationen mellan vetenskaplig grund och beprövad erfarenhet och dess betydelse för lärarprofessionen",
+        "reflektera över etiska utmaningar vetenskapen kan ge upphov till",
+        "ha kännedom om olika forskningsmetodiker och kunna relatera till olika typer av vetenskapliga frågeställningar",
+        "diskutera relationen mellan undervisning, lärande och bedömning av elevers kunskapsutveckling utifrån ämnesdidaktiska teorier, teorier om bedömning, läroplansteori samt aktuella styrdokument",
+        "utforma och diskutera bedömningssituationer med formativa och summativa syften utifrån relevanta mål i aktuella styrdokument vid bedömning av elevers kunskaper, samt diskutera rättssäkerhet i samband med betygsättning",
+        "utforma och diskutera undervisning med olika typer av interaktion, med beaktande av mångkulturella och flerspråkiga dimensioner samt användningen av digitala verktyg för elevernas delaktighet och kunskapsutveckling",
+        "diskutera och problematisera pedagogisk och didaktisk utveckling av undervisning och dess relation till vetenskaplig grund och beprövad erfarenhet",
+        "självständigt granska och värdera undervisning samt diskutera och motivera utformning av ett lämpligt utvecklingsarbete"
+      ]
+    },
+    {
+      "Department": "317",
+      "CourseCode": "UQS01F",
+      "CourseTitle": "Specialpedagogiska utmaningar i en skola för alla",
+      "CourseContent": "Kursen behandlar för professionen specifika verksamheter som har ansvar för alla barns respektive elevers utveckling och lärande, med särskilt ansvar för barn och elever i behov av särskilt stöd. Barns och elevers delaktighet och inflytande diskuteras i relation till nationella och internationella styrdokument. Kursen ger fördjupade kunskaper i hur lärare kan identifiera specialpedagogiska behov, inklusive neuropsykiatriska svårigheter, för att i samverkan med andra anpassa undervisningen. Specialpedagogiska insatser relateras till vetenskaplig grund och beprövad erfarenhet samt etiska aspekter. Med utgångspunkt i specialpedagogik som tvärvetenskap belyser kursen såväl historiska synsätt på specialpedagogiska insatser som dagens undervisning, till exempel i digitala miljöer.",
+      "ILO-list-sv": [
+        "beskriva och exemplifiera centrala specialpedagogiska begrepp och perspektiv",
+        "förklara och resonera kring hur lärare kan identifiera specialpedagogiska behov i undervisningen, inklusive neuropsykiatriska svårigheter, och hantera dessa i samverkan  med barn respektive elever, vårdnadshavare, lärare och andra",
+        "resonera kring och motivera lärares bemötande av barn/elever i behov av extra anpassningar, särskilt stöd eller individanpassningar och barns/elevers rätt till delaktighet och inflytande",
+        "kritiskt värdera hur lärare kan utforma inkluderande undervisning för alla barn/elever i relation till vetenskaplig grund och beprövad erfarenhet"
+      ]
+    },
+    {
+      "Department": "432",
+      "CourseCode": "KZ8001",
+      "CourseTitle": "Mjuka material",
+      "CourseContent": "a. Kursen behandlar grundläggande fysikaliska fakta,  viktiga för förståelsen av struktur, dynamik och egenskaper hos komplexa kemiska system såsom polymerer, kolloider och flytande kristaller. Kursens innehåll har speciell inriktning på materialkemiska problem. Introduktionen till kursen omfattar en genomgång av grundläggande matematik och fysik. Fysikavsnittet fokuserar på molekylära växelverkningar, relevanta för kolloidala och ordnade system. I kursen presenteras grundläggande teorier som beskriver fysiken bakom fasövergångar, stabilitet i kolloidala dispersioner, molekylär orienteringsordning samt aggregationsfenomen. Användningen av molekylär spektroskopi, diffraktion och spridningsmetodik studeras och övas.  b. Kursen består av följande moment: 1.\tTeori (Theory) 4,0 hp 2.\tLaborationer (Laboratory Exercises) 3,5 hp",
+      "ILO-list-sv": [
+        "kunna visa grundläggande kunskaper om molekylära växelverkningar relevanta för kolloidala partiklar, polymerer, och flytande kristaller",
+        "kunna redogöra för teoretiska grunder till beskrivning av fasövergångar,  orienteringsordning samt kolloidal stabilitet",
+        "kunna förklara självaggregation och polymorfism i ytaktivaämnen med utgångspunkt från de fundamentala molekylära växelverkningarna",
+        "kunna välja lämpliga spektroskopiska eller diffraktions-metoder för studier av struktur, ordning och dynamik i mjuka material"
+      ]
+    },
+    {
+      "Department": "154",
+      "CourseCode": "TTA605",
+      "CourseTitle": "Facköversättning II",
+      "CourseContent": "Kursen är en fördjupning inom facköversättning som yrkesverksamhet. Den behandlar översättning av centrala typer av ekonomiska och juridiska facktexter med strategier anpassade till målgrupp, genre och syfte. Studenten tränas i att med översättningsteoretisk förankring redogöra för och diskutera de drag i översättningsprocessen som kräver särskild uppmärksamhet vid översättning av ekonomiska och juridiska facktexter. Kursen ger också färdigheter i att kritiskt granska och värdera relevant information för yrkesmässig facköversättningsverksamhet.",
+      "ILO-list-sv": [
+        "översätta centrala typer av ekonomiska och juridiska facktexter så att innehållet i källtexten återges på ett adekvat sätt",
+        "skapa måltexter som är anpassade till målspråkets krav vad gäller genre, målgrupp och syfte",
+        "redogöra för och diskutera med översättningsteoretisk förankring de drag i översättningsprocessen som kräver särskild uppmärksamhet vid översättning av ekonomiska och juridiska facktexter",
+        "kritiskt granska och värdera relevant information för yrkesmässig facköversättningsverksamhet samt för översättningsprocessen relevanta hjälpmedel"
+      ]
+    },
+    {
+      "Department": "172",
+      "CourseCode": "JKA820",
+      "CourseTitle": "Avancerad japanska II",
+      "CourseContent": "Kursen syftar till att befästa och fördjupa färdigheter i japanska gällande såväl skrift som tal på en avancerad nivå och i akademiska sammanhang. Tyngdpunkten läggs på analys av språkbruk/språkanvändning ur ett kognitivt lingvistiskt perspektiv. Kursen tränar förmågan att förstå samspelet mellan syntax och semantik, språk och tanke som tillämpas i inlärningen av det japanska språket.",
+      "ILO-list-sv": [
+        "självständigt analysera språkbruket i kursens texter",
+        "göra egna analys- och förklaringsmodeller med kursens texter som utgångspunkt",
+        "diskutera hur analys- och förklaringsmodellerna kan användas för den egna inlärningen såväl som inlärning i allmänhet"
+      ]
+    },
+    {
+      "Department": "220",
+      "CourseCode": "JU408A",
+      "CourseTitle": "Aktiemarknadsrätt",
+      "CourseContent": "Kursens övergripande syfte är att ge den studerande fördjupade kunskaper och färdigheter i aktiemarknadsrättsliga frågor inklusive EU:s reglering på området samt i någon mindre utsträckning hur vissa rättsfrågor löses i USA. Vidare innehåller kursen moment av rättsekonomi, lagstiftningslära och rättspolitik samt är präglad av ett kritiskt förhållningssätt på både makro- och mikronivå.    Inom ovanstående ram ingår:  – Aktiemarknadens funktion, ändamål och aktiemarknadens aktörer, – börsnoteringskrav, – informationskrav enligt lag, avtal m.m. jämte prospektregler,  – förvärv av olika slag med fokus på offentliga uppköpserbjudanden och s.k. budplikt, fusioner och inkråmsförvärv, – tvångsinlösen enligt aktiebolagslagen, – relevanta rekommendationer och beslut av Aktiemarknadsnämnden, – företagsstyrningskoden, och – marknadsmissbruksregler, s.k. flaggning och insiderregler, samt – skadeståndsansvaret för det enskilda bolaget, bolagets ledning, enskilda aktörer på marknaden vid felaktig informationsgivning på primär- och sekundärmarknaden.",
+      "ILO-list-sv": [
+        "visa väsentligt fördjupad kunskap i och förståelse för aktiemarknadsrättsliga frågeställningar och alternativa lösningar",
+        "visa väsentligt fördjupad kunskap om aktiemarknadsrättens vetenskapliga grund i såväl rättsligt som ekonomiskt avseende",
+        "ha väsentligt fördjupad kunskap om aktiemarknadsrättens roll nationellt, inom EU samt i viss mån i USA",
+        "ha insikt i rättsekonomins betydelse för aktiemarknadsrätten ävensom olika lagtekniska lösningars konsekvenser för bl.a. investerare samt ytterst samhällsekonomin",
+        "visa väsentligen fördjupad förmåga att med hjälp av olika rättsliga metoder tillämpa och tolka aktiemarknadsrättsliga regler samt bedöma aktiemarknadsrättsliga problem",
+        "visa väsentligen fördjupad förmåga att med hjälpa av olika rättsliga metoder systematiskt, kritiskt och självständigt identifiera, formulera och analysera aktiemarknadsrättsliga frågeställningar",
+        "visa fördjupad förmåga att analysera konsekvenserna av olika lagtekniska lösningar på makro- och mikronivå samt utvärdera dem",
+        "självständigt och kritiskt ifrågasätta, analysera, utvärdera och presentera alternativa synsätt och lösningar inom aktiemarknadsrätten och bedöma de samhälleliga effekterna"
+      ]
+    },
+    {
+      "Department": "165",
+      "CourseCode": "FR011A",
+      "CourseTitle": "Franska, förberedande kurs I",
+      "CourseContent": "Kursen syftar till att ge grundläggande kunskaper i franska. Avklarad kurs motsvarar nivå A1 enligt den gemensamma europeiska referensramen för språk (CEFR). Kursen kräver inte några förkunskaper i franska. Studietakten är hög och förutsätter en stor del självstudier. Godkänd kurs ger behörighet till Franska, förberedande kurs II vid Stockholms universitet.  Kursen består av följande delkurser:  Fransk grammatik och ordkunskap 1, 3 hp: I delkursen ingår grundläggande grammatik, såsom presens, passé composé och framtid av regelbundna och frekventa oregelbundna verb samt pronomen, determinanter, substantiv- och adjektivmorfologi, grundläggande prepositioner, adverbiella uttryck, frågeord och räkneord. Ordkunskapen behandlar ca 700 ord och uttryck från det centrala franska ordförrådet.  Fransk grammatik och ordkunskap 2, 3 hp: Kursen bygger vidare på fransk grammatik och ordkunskap I. Här ingår bland annat verbmorfologi av fler frekventa verb, grundläggande infinitivkonstruktioner, imperativ, reflexiva verb, prepositionsattribut, objektspronomen, indefinita pronomen, imparfait, demonstrativa pronomen, futur simple och conditionnel. Ordkunskapen behandlar ca 700 ytterligare ord och uttryck från det centrala franska ordförrådet.  Hörförståelse och muntlig framställning 1, 5 hp: Genomgång av grundläggande begrepp inom fransk fonetik och franska uttalsregler. Övningar i enklare dialog, hörförståelse och uttal. Den övervägande delen av hörförståelseövningarna görs på egen hand enligt lärarens anvisningar.  Skriftlig produktion 1, 4 hp: Enklare texttyper produceras på franska. I delkursen ingår också en mindre del översättning från svenska till franska.",
+      "ILO-list-sv": [
+        "behärska huvuddelen av delkursens grammatiska moment (se ovan)",
+        "behärska ca 400 ord ur det centrala franska ordförrådet",
+        "behärska huvuddelen av delkursens grammatiska moment (se ovan)",
+        "behärska ca 800 ord ur det centrala franska ordförrådet",
+        "förstå tal på franska om bekanta ämnen",
+        "uttrycka sig om vardagliga ämnen på franska",
+        "i huvudsak tillämpa de viktigaste betydelseskiljande särdragen i fransk fonetik och fonologi",
+        "tillämpa franskans grundläggande grammatiska regler i kortare texter",
+        "använda kursens ordförråd i kontext",
+        "översätta enklare meningar till och från franska"
+      ]
+    },
+    {
+      "Department": "130",
+      "CourseCode": "UM8006",
+      "CourseTitle": "Undervisning och lärande i matematik och naturvetenskap i flerspråkiga klasser",
+      "CourseContent": "Problemställningar, teoretiska perspektiv, etiska frågor samt resultat inom forskning om flerspråkighet i matematikämnets och naturvetenskapsämnenas didaktik. Identifierade problemställningar som translanguaging och begreppsbildning på två språk tas upp, liksom hur flerspråkighet kan vara en resurs för lärande i matematik och naturvetenskapliga ämnen.",
+      "ILO-list-sv": [
+        "redogöra för några olika teoretiska perspektiv på flerspråkighet och lärande i matematik och naturvetenskap",
+        "redogöra för och kritiskt granska problemställningar inom forskningsområdena flerspråkighet i matematikämnets eller naturvetenskapsämnenas didaktik",
+        "kritiskt granska och systematiskt analysera, bedöma och hantera problemställningar och situationer i matematik- eller naturvetenskapsundervisning i flerspråkiga klassrum"
+      ]
+    },
+    {
+      "Department": "306",
+      "CourseCode": "YP028U",
+      "CourseTitle": "Kvalitetsarbete i yrkesutbildning – VAL",
+      "CourseContent": "I kursen behandlas olika praxisnära forskningsmetoder och vetenskapliga utgångspunkter av relevans för att bedriva utvecklings- och kvalitetsarbete för en hållbar yrkesutbildning.",
+      "ILO-list-sv": [
+        "redogöra för grundläggande vetenskapsteoretiska principer",
+        "diskutera och jämföra erfarenhetsbaserad kunskap och vetenskapligt grundad kunskap och dessas betydelse för yrkesutövningen",
+        "resonera om hållbar utveckling inom det egna yrkesområdet",
+        "beskriva kvalitativa och kvantitativa forskningsmetoder och göra välgrundade val av metod för utvärdering av yrkesutbildning",
+        "planera, genomföra och kritiskt granska kvalitets- och utvecklingsarbeten"
+      ]
+    },
+    {
+      "Department": "150",
+      "CourseCode": "ENRFH1",
+      "CourseTitle": "Reformationslitteratur",
+      "CourseContent": "Kursen behandlar tidigmodern engelsk litteratur i olika genrer (exempelvis dramatik, poesi, brev, och predikningar), i relation till de omvälvande förändringar av samhället som Reformationen innebar, inte minst på grund av spänningen mellan katolicism och protestantism. Olika sätt att kritiskt närma sig perioden och dess litteratur behandlas också, liksom reformationslitteraturens sociala, teknologiska och institutionella förutsättningar.",
+      "ILO-list-sv": [
+        "redogöra för idéer, teorier, teman, och begrepp som förekommer i reformationslitteratur",
+        "kritiskt analysera såväl reformationslitteratur, som relevanta kritiska och teoretiska texter",
+        "självständigt formulera och motivera tolkningar av reformationslitteratur med hjälp av relevanta begrepp och metoder",
+        "uttrycka sig ändamålsenligt på akademisk engelska i skrift, i diskussioner och muntlig framställning"
+      ]
+    },
+    {
+      "Department": "220",
+      "CourseCode": "JU735A",
+      "CourseTitle": "Den nya konstitutionella rätten",
+      "CourseContent": "Den svenska konstitutionella rätten har förändrats under främst 2000-talet.  Mycket beroende på europarättens inflytande men också beroende av de reformer som gjorts i Regeringsformen (RF) 2010. Denna specialkurs i konstitutionell rätt tar främst sikte på den svenska konstitutionella rätten ur både teoretiskt som praktiskt perspektiv. Främst behandlas den nya RF (ikraft 2011), men även Tryckfrihetsförordningen (och Yttrandefrihetsgrundlagen) aktualiseras. Exempel på frågor som behandlas är relationen mellan riksdag och regering respektive regering och myndigheter, kommunernas rättsliga ställning, skyddet av grundläggande rättigheter, domstolarnas ställning, normgivningsmakten och konstitutionella frågor i samband med lagstiftningsproceduren. Kursen utgår från dagsaktuella exempel och rätten analyseras utifrån ett kritiskt perspektiv och genom att presentera alternativa synsätt. Som exempel kan nämnas riksdagens roll som främsta lagstiftare, myndigheternas roll, domstolarnas rättsliga ställning, konflikter mellan rättigheter och rättigheter för enskilda respektive för juridiska personer. En del av kursen ägnas åt Europakonventionen och EU:s inverkan på den svenska konstitutionella rätten i vid mening.",
+      "ILO-list-sv": [
+        "visa fördjupad kunskap i och förståelse av konstitutionella grundbegrepp, deras skiftande innehåll och koppling till rättshistoria, internationell rätt, allmän rättslära och statsvetenskap",
+        "visa metodologiska färdigheter avseende rättstillämpning, rättsjämförelser och rättsfallstolkning, samt insikter i rättspolitisk analys och argumentation",
+        "självständigt och kritiskt bedöma och värdera juridiska frågeställningar på den konstitutionella rättens område med hänsyn till relevanta samhälleliga frågor"
+      ]
+    },
+    {
+      "Department": "130",
+      "CourseCode": "UM57VU",
+      "CourseTitle": "Verksamhetsförlagd utbildning och ämnesdidaktik i matematik och svenska för åk F-6 - kurs inom VAL",
+      "CourseContent": "a. Del 1: Består av verksamhetsförlagd utbildning där studenten deltar i skolans verksamhet i relevant årskurs. Studenten ska planera och leda undervisning samt anpassa sin undervisning till elevers behov. Studenten förväntas dokumentera, analysera och bedöma elevers kunskapsutveckling. Studenten förväntas också planera för elevers delaktighet i undervisning.  Del 2: I del 2 integrerar studenten ämnesdidaktisk teori och praktik utifrån egna erfarenheter och systematisk reflektion.     b. Kursen består av följande delar: Del 1 - Verksamhetsförlagd utbildning, 12 hp Del 2 - Ämnesdidaktik i matematik och svenska, 3 hp",
+      "ILO-list-sv": [
+        "i kommunikation med elever anpassa sitt lyssnande, talande och skrivande till olika elevers förutsättningar",
+        "självständigt skriva och motivera en längre ämnesplanering med tydliga mål relaterade till ämnesdidaktiska teorier och aktuella nationella styrdokument, samt genomföra och tillsammans med andra utvärdera och utveckla planeringen mot målen",
+        "självständigt och ansvarsfullt leda och utveckla lärandeaktiviteter utifrån adekvata ämneskunskaper, ämnesdidaktiska och didaktiska kunskaper",
+        "med hjälp av kunskaper om bedömning, dokumentera, analysera och bedöma elevers lärande och utveckling, samt konstruktivt kommunicera bedömningen till eleverna",
+        "utifrån ämnesdidaktiska kunskaper använda digitala verktyg i den pedagogiska verksamheten",
+        "under handledning anpassa sin undervisning till elevers olika behov av särskilt stöd",
+        "under handledning tydligt och med ett för sammanhanget adekvat och funktionellt språkbruk skriftligt eller muntligt kommunicera med vårdnadshavare i grupp eller enskilt om elevers lärande och utveckling",
+        "under handledning använda beprövade strategier för att motverka diskriminering eller annan kränkande behandling av elever, samt främja jämställdhet och jämlikhet enligt skolans värdegrund",
+        "under handledning kommunicera och förankra skolans värdegrund till elever, inbegripet de mänskliga rättigheterna och de grundläggande demokratiska värderingarna",
+        "formulera sin pedagogiska grundsyn mot bakgrund av egna undervisningsexempel, värderingar, yrkesetik och ämnesdidaktisk teori, i syfte att utveckla sin undervisningskompetens i matematik och svenska"
+      ]
+    },
+    {
+      "Department": "314",
+      "CourseCode": "SU7215",
+      "CourseTitle": "Kvalitativ forskningsmetod",
+      "CourseContent": "Kursen behandlar •\tfördjupad tillämpningen av olika kvalitativa forskningsmetoder (intervjuer, observationer, textanalys) •\tkritisk granskning av olika forsknings- och analysmetoder •\tolika analytiska tillvägagångssätt inom kvalitativ forskning •\tbegrepp som validitet och reliabilitet och hur de kan relateras till och värderas vid analysen av ett kvalitativt material •\tfördjupning och problematisering av forskningsetiska principer",
+      "ILO-list-sv": [
+        "identifiera, kategorisera och värdera ett kvalitativt empiriskt material",
+        "kritiskt granska, analysera och värdera olika forskningsmetoders användningsområden",
+        "kritiskt granska och motivera forskningsetiska principer",
+        "självständigt tillämpa och värdera olika forskningsmetoder",
+        "självständigt tillämpa och värdera olika analysmetoder",
+        "genomföra uppgiften inom angiven tidsram"
+      ]
+    },
+    {
+      "Department": "310",
+      "CourseCode": "SO7021",
+      "CourseTitle": "Modern sociologisk teori",
+      "CourseContent": "Kursens syfte är att ge en orientering om modern sociologisk teori samt en fördjupad kunskap om vissa utvalda teoretiker och/eller riktningar inom sociologin. Med \"modern sociologisk teori\" avses perioden efter funktionalismens sammanbrott omkring 1960 och fram till 1990-talet. Från mitten av 1990-talet och fram till idag har sociologin utvecklats i en mängd olika riktningar och bilden av sociologin framstår idag som mer splittrad än tidigare. Det finns inte längre ett identifierbart antal sociologer som dominerar den teoretiska diskussionen inom ämnet. Till de mer framträdande teoretikerna under perioden 1960-1995 hör Pierre Bourdieu, Michel Foucault, Anthony Giddens, Erving Goffman och Jürgen Habermas. Listan är helt manlig och speglar den hittillsvarande manliga dominansen inom sociologin. Denna dominans har dock utmanats på bred front av feminismen, som under de senaste decennierna har gett starka impulser till en förändring av sociologin. Andra viktiga riktningar inom sociologin under 80- och 90-talen är postmodernismen och \"rational choice\". Av dessa har framförallt den första spelat en viktig roll även inom feminismen.",
+      "ILO-list-sv": [
+        "ha kännedom om huvudlinjerna i den moderna sociologins utveckling",
+        "kunna förstå innebörden i centrala begrepp och teorier i modern sociologi",
+        "kunna förstå likheter och skillnader mellan företrädare för den moderna sociologin",
+        "veta hur den moderna sociologin påverkas av den klassiska",
+        "kunna använda relevanta delar av den moderna sociologin i egna analyser av sociala fenomen",
+        "kunna analysera innehållet i centrala texter av moderna sociologer på ett klart, välformulerat och välargumenterat sätt",
+        "förhålla sig kritisk till den moderna sociologiska teorin; dess förtjänster och brister"
+      ]
+    },
+    {
+      "Department": "404",
+      "CourseCode": "MO4003",
+      "CourseTitle": "Dynamisk meteorologi II",
+      "CourseContent": "Kursen behandlar teorin för atmosfärens storskaliga dynamik, samt kopplingen mellan denna teori och observerad strömning i atmosfären. Detta innefattar:  • allmän metodik för att studera vågor genom Fourieranalys • Rossbyvågor och baroklin instabilitet • vädersystem på mellanbreddgraderna",
+      "ILO-list-sv": [
+        "tillämpa teorin för atmosfärens storskaliga dynamik",
+        "muntligt presentera vädersituationer och deras koppling till dynamisk meteorologisk teori"
+      ]
+    },
+    {
+      "Department": "485",
+      "CourseCode": "MI7010",
+      "CourseTitle": "Miljölagstiftning, planering, förvaltning och kommunikation",
+      "CourseContent": "a. Kursen behandlar följande:  - miljölagstiftning på främst nationell nivå men även grundläggande EU-rätt och internationell rätt rörande den yttre miljön och hälsoskydd; - grundläggande förvaltningsrätt och dess tillämpningar samt förutsättningar, metoder, innehåll och utförande inom kommunal planering och förvaltning; - filosofiska idéer om hur människan förhåller sig gentemot miljön, ekosystem och sitt ansvar inom sin yrkesroll; - strategier och processer för kommunikation och informationsspridning på universitet, myndigheter och företag.  b. Kursen består av följande delar: Del 1, Miljölagstiftning och fysisk planering (Environmental Legislation and Physical Planning) 9 hp Del 2, Förvaltningsrätt och kommunal förvaltning (Administrative Law and Municipal Administration) 3 hp Del 3, Miljö- och yrkesetik samt kommunikation (Environmental and Occupational Ethics and Communication) 3 hp",
+      "ILO-list-sv": [
+        "tillämpa gällande nationell lagstiftning och regelverk men även EU-rätt och internationell rätt inom miljö- och hälsoskyddsområdet samt handlägga ärenden inom dessa områden (del 1 och del 2)",
+        "redogöra för fysisk planering på kommunal nivå samt förklara och värdera översiktsplanering och frågor kring hållbar samhällsplanering (del 1 och del 2)",
+        "värdera och diskutera etiska och rättssäkerhetsmässiga aspekter på myndighetsutövning och den egna yrkesrollen (del 1 och del 3)",
+        "redogöra för olika filosofiska idéer om hur människan bör förhålla sig gentemot miljön, ekosystem samt i sin yrkesroll (del 3)",
+        "kommunicera underlag och naturvetenskapliga, juridiska, samhälleliga beslut till avnämare på ett för lekmän begripligt och vetenskapligt korrekt sätt (del 3)"
+      ]
+    },
+    {
+      "Department": "312",
+      "CourseCode": "AKA127",
+      "CourseTitle": "Viktimologi: perspektiv på brottsoffer",
+      "CourseContent": "Viktimologin har antagit olika skepnader, bl a beroende på vilka perspektiv som har varit dominerande. Här ryms, som en spegelbild av kriminologin, både individualistiska och biologiska förklaringsmodeller, samt sociologiska modeller med inriktningar som Critical Victimology.  Utvecklingen från individ- till struktur-perspektiv innebär att nya frågor och fält undersöks.  Ny kunskap skapas. Från att se enbart gärningspersonen som aktör, inkluderas numera även den utsatta. Nyare viktimologi fokuserar på samspel mellan aktörerna, hur var och en bidrar, eller anses bidra, till händelsen. Och hur brottshändelsen redovisas, skildras och diskuteras av olika aktörer inom t ex rättsväsendet, brottsofferorganisationer, inom forskningen och av media.  Kursen fokuserar på hur  olika perspektiv på brottsoffer konstrueras och vilka konsekvenser det får. Vilka frågor ställs och vilka syften anges? Och vilka frågor och perspektiv saknas? Med utgångspunkt i juridik-, kriminologi- och historieämnena belyser kursen den komplexitet som forskare och praktiker inom ämnet viktimologi möter.",
+      "ILO-list-sv": [
+        "Beskriva struktur och utveckling av utsatthet för brott och skildringar av sådan utsatthet",
+        "Applicera teoretiska och metodologiska förklaringar till utsatthet for brott och skildringar av sådan utsatthet",
+        "Analysera vad som ligger bakom utsatthet for brott, skildringar av sådan utsatthet och dessas förändringar över tid",
+        "Presentera egen tematisk viktimologisk fokusering skriftligt och muntligt. Detta görs dels i form av paper. Dels som lektion, seminarium, caseövning, eller annan pedagogiskt genomarbetad redovisningsform."
+      ]
+    },
+    {
+      "Department": "302",
+      "CourseCode": "FE6603",
+      "CourseTitle": "Tillväxt",
+      "CourseContent": "Kursen består av följande examinationsmoment:  - Tillväxt 7,5 hp, provkod 6603  Kursens innehåll Målet med kursen är att ge studenterna insikt i de problem och möjligheter som är kopplade till att leda tillväxt i entreprenörssatsningar. Kursen syftar till att införa en rad begrepp, ramar, och tumregler som gör det möjligt för folk att agera entreprenöriellt i organisationer av alla storlekar och typer.   Kursen fokuserar på de beslut och åtgärder som ägare och chefer tar för att identifiera och välja möjligheter, att erhålla och fördela resurser, utmana och leda personal samt anpassa personliga mål och strategier på företagsnivå till föränderliga personliga och affärsmässiga förhållanden. I denna process granskar kursen utmaningar för ledningen som är typiska för olika skeden i företagets utveckling – uppstart, tillväxt, riktningsändringar etc.   Genom att använda denna ram kommer kursen att behandla frågor av särskild vikt för snabbt växande företag såsom nätverksbyggande, ledning med begränsade resurser, likviditetsplanering, delegering och professionalisering av verksamheten i takt med att den växer, krishantering. Samtidigt utövas viss försiktighet för att undvika att hämma entreprenörsandan i takt med att organisationen blir större och mer komplex.",
+      "ILO-list-sv": [
+        "Analysera och förklara varför företag växer och vad det innebär för samhället som helhet",
+        "Förklara olika typer av resurser och dess betydelse för företagens tillväxt",
+        "Förklara begreppet konkurrensfördelar och analysera konkurrensfördelarna hos företag med hög tillväxt",
+        "Beskriva begreppet internationell tillväxt och förklara för vem och varför det kan vara lämpligt",
+        "Beskriva olika typer av riskkapital, använda olika modeller för företagsvärdering och argumentera för deras betydelse för företag i olika stadier",
+        "Förklara begreppet exit-modell. För vem och varför skulle en viss exit-modell vara lämplig",
+        "Anpassa personliga mål och strategier på företagsnivå för att ändra personliga och affärsmässiga villkor",
+        "Argumentera för vanliga utmaningar när de beslutar att expandera och få ett företag att växa",
+        "Förstå och visa hur ett företag kan förbli entreprenöriellt även i en tillväxtfas"
+      ]
+    },
+    {
+      "Department": "172",
+      "CourseCode": "ABMGF8",
+      "CourseTitle": "Mellanösterns moderna historia: 1500-1920",
+      "CourseContent": "Den här kursen ger en översikt över Mellanösterns moderna historia från de abbassidiska och seldjukiska rikenas nedgång till det osmanska rikets uppgång fram till slutet av första världskriget. Kursen antar både ett kronologiskt och ett tematiskt perspektiv, för att beskriva de mest relevanta dynamikerna i regionen i samband med det osmanska rikets expansion, med särskilt fokus på politiska och legala strukturer, socioekonomiska omvandlingar och relationer med framväxande europeiska imperier som Ryssland, det Habsburgska riket, Portugal, Storbritannien, Frankrike, Italien, Sverige och Nederländerna.  Syftet är att göra det möjligt för studenterna att beskriva regional dynamik inom Mellanöstern under loppet av de sex århundradena som det osmanska riket styrde på Balkan, i Nordafrika, de arabiska områdena och Västasien. Kursen behöver i detta avseende även koppla Mellanöstern och Nordafrika till andra regioner i den större eurasiska regionen och anta ett globalt perspektiv. Det var till exempel det osmanska riket som föranledde de euro-atlantiska monarkierna i Spanien, Portugal och Nederländerna att avsätta resurser för att säkra alternativa rutter till Asien i jakten på direkt tillgång till kryddmarknaderna som vid den tiden behärskades av det osmanska riket. Denna kurs kommer också att hjälpa studenterna att förstå framväxten av två andra stora muslimska makter under denna tidsperiod: det safavidiska riket och mogulimperiet.  Samtidigt kommer framväxten av Mellanöstern, som såväl ett geopolitiskt begrepp och ett forskningsfält, att diskuteras i ett sociokulturellt sammanhang format av europeisk imperialism och de intellektuella följdverkningarna av detta diskuteras genom att studera betydande verk som kritiserar orientalism inom området postkoloniala studier. Detta kommer att göra det möjligt för studenterna att utveckla en kritisk översikt över sitt studieområde, dess historiska uppkomst och dess nuvarande begränsningar beroende på om de omfattar eller utesluter denna avgörande period i regionens moderna historia.",
+      "ILO-list-sv": [
+        "Visa kunskap om Mellanösterns historia från uppkomsten av det osmanska riket fram till slutet av första världskriget och en förmåga att beskriva de viktigaste politiska och socioekonomiska trenderna och frågorna och visa hur de hänger samman",
+        "Visa förmåga att skapa förbindelser mellan olika regioner i Mellanöstern och att placera Mellanöstern i ett historiskt bredare transregionalt, till och med globalt sammanhang",
+        "Visa förmåga att kritiskt reflektera över Mellanöstern som både ett geopolitiskt begrepp och ett studieområde genom att utgå från de komplexa relationer som utvecklats under det osmanska rikets historia och dess rivalitet med europeiska imperier och det safavidiska riket"
+      ]
+    },
+    {
+      "Department": "120",
+      "CourseCode": "MK1034",
+      "CourseTitle": "Medie- och kommunikationsvetenskap I",
+      "CourseContent": "Inom medie- och kommunikationsvetenskap studeras mediernas roll i samhälle och kultur, deras produktionsvillkor, innehåll och användning i ett historiskt och samtida perspektiv. Såväl traditionella massmedier, som press, radio och TV, som digitala medier och nya medieformer studeras. Metoder för att kritiskt analysera medieinnehåll och användning ges stort utrymme.  Medier i tid och rum, 7,5 hp Delkursen behandlar olika mediers och kommunikationsformers framväxt och aktuella utveckling, främst i Sverige, samt de rättsliga ramar och ekonomiska förhållanden som kännetecknar dagens mediesystem. Såväl ett historiskt som ett samtida perspektiv inbegrips.   Medier, kultur, samhälle I, 7,5 hp  Delkursen syftar till att ge en förståelse för mediernas och kommunikationens roll i samhället, och kunskap om hur synsätten på medier förändrats över tiden. En överblick ges över hur medieforskningen har växt fram inom två skilda teoritraditioner, dels den s k huvudfåran, med betoning på effektforskning, dels den kritiska traditionen.   Medier, kultur, samhälle II, 7,5 hp Delkursen syftar till att ge en förståelse för mediernas och kommunikationens roll i samhället och hur medier kan belysas från olika perspektiv. Delkursen fokuserar på några centrala teman i dagens medieforskning, som genus, klass, etnicitet, synen på informationssamhället, och globaliseringens sociala betydelse.  Internet och digitala medier, 7,5 hp Delkursen syftar till att ge en grundläggande orientering om de centrala frågor och teorier som framväxten av nya medieteknologier har gett upphov till. Nyckelbegrepp om nya medier, vilka gör anspråk på att definiera de särdrag som utmärker fältet nya medier som helhet, behandlas.",
+      "ILO-list-sv": [
+        "redogöra för de institutionella förhållanden som utgör väsentliga villkor för massmediernas verksamhet",
+        "visa kunskap om massmediernas roll i samhället ur ett historiskt perspektiv",
+        "kritiskt undersöka produktionsvillkoren hos en viss medieorganisation",
+        "visa grundläggande färdighet i akademiskt skrivande",
+        "visa kunskap om massmediernas roll i samhället och kulturen samt de ekonomiska, politiska, sociala och kulturella sammanhang de verkar i",
+        "redogöra för och diskutera medieforskningens utveckling sedan 1900-talets början med avseende på huvudfårans publikforskning och den kritiska medieforskningen",
+        "redogöra för och tillämpa kunskaper om centrala områden inom medieforskningen som genus, klass, etnicitet, offentlighet, informationssamhället och globaliseringens samhälleliga och sociala betydelse",
+        "visa färdighet i akademiskt skrivande vad gäller disposition, korrekt referenshantering samt språkbehandling",
+        "genomföra ålagda uppgifter inom givna tidsramar",
+        "redogöra för och diskutera aktuella teorier och nyckelbegrepp rörande internet och digitala medier",
+        "reflektera över de centrala frågor och teorier som framväxten av nya medieteknologier har gett upphov till",
+        "genomföra mindre analyser av innehåll på internet utifrån de teorier och metoder som kursen behandlar"
+      ]
+    },
+    {
+      "Department": "158",
+      "CourseCode": "TYA1IS",
+      "CourseTitle": "Tyska I, Ämneslärarprogrammet med inriktning mot arbete i gymnasieskolan",
+      "CourseContent": "Kursen behandlar på ett grundläggande sätt tysk formlära, syntax och ordbildning. Dessutom behandlar kursen tyskspråkig skönlitteratur från 1945 till idag och kultur i de tyskspråkiga länderna. I kursen övas även muntlig och skriftlig språkfärdighet i tyska.  Kursen vänder sig till studenter som har för avsikt att arbeta som lärare i tyska. Fokus ligger på att ge grundläggande ämneskunskaper som krävs för yrkesutövningen.  Kursen består av följande delar: Tysk grammatik, 5 hp Delkursen behandlar grundläggande språkvetenskapliga begrepp ur ett kontrastivt perspektiv samt tysk formlära, syntax och ordbildning.   Språklig textkommentar, 2,5 hp Delkursen behandlar grundläggande språkliga strukturer genom analys av ord, uttryck och satser i givna texter samt viss tysk formlära och syntax.    Kultur i de tyskspråkiga länderna, 4 hp  Delkursen behandlar kulturella företeelser i de tyskspråkiga länderna ur ett historiskt perspektiv.   Konversation, 2 hp I delkursen övas talad tyska, delvis med anknytning till aktuella ämnen inom de tyskspråkiga länderna.  Uttal, 1,5 hp Delkursen behandlar de grundläggande reglerna för tyskt uttal och fonetisk skrift.  Processkrivning och översättning 3,5 hp I delkursen övas den skriftliga färdigheten genom översättningar från svenska till tyska och författande av olika former av argumenterande text, samt förmågan att söka och värdera information inom de kunskapsområden som uppgifterna gäller.  Referatskrivning, 4 hp Delkursen övar den skriftliga färdigheten genom författande av olika former av resonerande text, bl.a. referatskrivning.   Tyskspråkig litteratur sedan 1945, 3 hp Delkursen behandlar tyskspråkig skönlitteratur från 1945 till idag.  Tyskspråkig litteratur och litteraturvetenskap, 4,5 hp Delkursen ger kunskaper i analys av tyskspråkig litteratur från 1945 till idag med hjälp av grundläggande litteraturvetenskaplig terminologi.",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "464",
+      "CourseCode": "GG7007",
+      "CourseTitle": "Den geovetenskapliga metoden",
+      "CourseContent": "Kursen behandlar: • geovetenskapens historia och filosofi • hur en vetenskaplig hypotes formuleras och prövas • hur vetenskapliga data granskas, behandlas och presenteras",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "108",
+      "CourseCode": "ARA104",
+      "CourseTitle": "Global arkeologi",
+      "CourseContent": "Kursen behandlar arkeologiska frågor från äldsta tid till nutid i ett globalt perspektiv. Kursen syftar till att genom ett brett geografiskt perspektiv visa hur olika kontinenters historia är sammanflätade med varandra genom rörelser av människor, idéer och föremål. Kursen uppmärksammar historiska globaliseringsprocesser och hur dessa kommer till uttryck i det arkeologiska källmaterialet. Kursen uppmärksammar även hur eurocentriska perspektiv påverkat bilden av andra kontinenters historia.",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "103",
+      "CourseCode": "ETG810",
+      "CourseTitle": "Sommarnöjen och minneslandskap. Södra Djurgården som natur- och kulturarv",
+      "CourseContent": "Södra Djurgården har en lång historia som utflyktsmål. Under de senaste århundraden har området varit skådeplats för olikartade verksamheter. Det har bedrivits jakt, här arrangerades den stora Stockholmsutställningen 1897, det har varit ett viktigt nav i stadens musikliv och här finns ett stort antal museer, Skansen och nöjesparken Gröna Lund. Södra Djurgården har varit en plats som inbjudit till såväl ostyrighet och lek, som en nyfikenhet på historia och det förflutna. Idag är Södra Djurgården en del av Nationalstadsparken och en plats som lockar inte bara Stockholmare utan också en stor mängd turister från när och fjärran. Kursen utgår ifrån södra Djurgården och de verksamheter som skapat dagens kultur- och naturarvstäta landskap. I kursen arbetar vi med frågor om hur olika kulturarvslager urskiljer sig och tar sig uttryck på museer, som monument och i andra minnespraktiker. Kursen vänder sig till den som arbetar inom turism, vill fördjupa sin förståelse för minnesplatser och upplevelseindustri eller som helt enkelt vill lära känna en del av Stockholm ur kulturanalytiskt perspektiv. Kursen genomförs genom föreläsningar, seminarium och studiebesök.",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "320",
+      "CourseCode": "SV7097",
+      "CourseTitle": "Globalisering, ekonomi och politik i Asien",
+      "CourseContent": "Kursen fokuserar framförallt på Indien, Kina och Sydostasien och utgår ifrån förändringar av den internationella ekonomin som inleddes i slutet av 1980-talet och kopplar dessa till nationella politiska diskussioner. Den indiska delen startar med liberaliseringen av den indiska ekonomin 1991 och följer sedan den ekonomiska utvecklingen fram till i dag. Parallellt behandlas de politiska processer som delvis föregick den ekonomiska liberaliseringen men som sedan uppträder tillsammans med denna. Det kinesiska exemplet tar sin utgångspunkt i den rörelse för ökad kulturell och politisk frihet som tog fart under 1980-talet och som till stor del fick sitt slut i samband med den militära massakern på demonstranter runtomkring Himmelska fridens torg i Beijing 1989. Den framgångsrika auktoritära reaktionen och den påföljande starka ekonomiska tillväxten har använts som argument att ifrågasätta tidigare etablerade samband mellan avancerad kapitalism, modernisering och demokratisering. Även Sydostasien har genomgått en explosiv ekonomisk utveckling och över mindre än en generation har en majoritet av de länderna rest sig ur fattigdom. Indonesien spås år 2050 inta positionen som världens fjärde största ekonomi och det fattiga Myanmar är nu den snabbast växande ekonomin i världen. Liksom i Kina, så har den snabba ekonomiska utvecklingen också medfört problem och utmaningar, t ex i en dramatisk ökning av ojämlikheter, växande miljöproblem och social otrygghet. Undantaget Indonesien så domineras regionen av en variation av mer eller mindre auktoritära politiska regimer, men samtidigt sker utvecklingen på samhällsnivå delvis i en pluralistisk riktning. Sett ur demokratiseringsteoretiska perspektiv som framförallt utvecklats utifrån västerländsk empiri, så ter sig mycket i dagens utveckling som svårbegriplig och motsägelsefull. Kursen ämnar därför att adressera ett nytt och viktigt forskningsområde om auktoritära regimers utveckling och förhållanden, som delvis utmanar tidigare föreställningar. Hur kan vi förstå staten, politiskt deltagande, representation, och det civila samhället i mer eller mindre auktoritära kontexter? Vilka krafter utmanar respektive försvarar den auktoritära politiken?",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "402",
+      "CourseCode": "FK8032",
+      "CourseTitle": "Magnetresonanstomografi MRT",
+      "CourseContent": "a. Kursen behandlar:  • grundläggande fysik gällande kärnspinnresonans • Blochs ekvationer • relaxation och kemiskt skift  • apparatur (magneter, spolar, gradienter) • spatiell inkodning, k-rummet och bildrekonstruktion • grundläggande pulssekvenser och pulssekvensparametrar • bildkontrast, viktning och bildartefakter • biologiska effekter och säkerhetsaspekter på kliniska undersökningar • avancerade tillämpningar såsom diffusionsbildtagning, funktionell MR, flödesbildtagning, angiografi, perfusion, MR-spektroskopi och parallell imaging • kliniska undersökningar, kontrastmedia och bildtagningsprotokoll.  b. Kursen består av två delar TEOR. Teori (Theory) 8,5 hp.  VFU1. Verksamhetsförlagd utbildning med kliniska laborationer (Supervised Vocational Training Practice with Clinical Laboratory Work) 1,5 hp",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "463",
+      "CourseCode": "GE7075",
+      "CourseTitle": "Politisk ekologi - markanvändning och naturresurser i ett lokalt till globalt perspektiv",
+      "CourseContent": "a. Kursen behandlar nyttjandet av mark och andra naturresurser från lokal till global skala och i ett politisk-ekologiskt perspektiv. Kursen inleds med ett teoretiskt block där den politiska ekologins framväxt och utveckling presenteras, och där jämförelser görs med andra vetenskapliga perspektiv gällande markanvändning och naturresurshantering (t.ex. geografisk landskapsanalys och resiliensteori). Kursen bygger därefter på fallstudier av lokalsamhällens bruk av mark- och vattenresurser, samt de naturgeografiska förhållanden under vilka dessa samhällen lever. Karaktären av, orsaker till och effekter av förändringar i naturresursutnyttjandet diskuteras och problematiseras, särskilt med en politisk-ekologisk ansats, men även i andra vetenskapliga perspektiv. Särskilt fokus läggs på sociala förändringsprocesser och ekologisk dynamik, med betoning på hur dessa kan samverka i tid och rum.  Olika miljöfrågor och deras konsekvenser, inom ramen för resurshantering i en global kontext, problematiseras och analyseras i relation till komplexitet, lokala förutsättningar, maktrelationer och historiska förhållanden. Vanligt utnyttjade politisk-ekologiska forskningsmetoder exemplifieras och diskuteras, med särskilt fokus på tvärvetenskapliga angreppssätt.  b. Kursen består av följande delar: 1. Teori och metod (Theory and Methods) 10 hp 2. Projektarbete (Project) 5 hp",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "310",
+      "CourseCode": "SOD300",
+      "CourseTitle": "Sociologi: Personal, arbete, organisation III",
+      "CourseContent": "Kursen består av tre delkurser: Modern sociologisk teori 7,5 hp, Sociologisk metod 7,5 hp och Uppsats 15 hp.  Modern sociologisk teori 7,5 hp ger en fördjupad presentation av centrala teoretiska perspektiv inom sociologin med tyngdpunkt på modern teori. Delkursen behandlar både enskilda betydande teoretiker och teoretiska teman som definierar viktiga forskningsområden inom sociologin.  Sociologisk metod 7,5 hp utgör en fortsättning och fördjupning av tidigare metodkurser. Kursen består av både kvantitativ och kvalitativ metod.  Uppsats 15 hp ska erbjuda ramarna för det självständiga examensarbetet, uppsatsen. Delkursen motsvarar 10 veckors heltidsstudier huvudsakligen i slutet av terminen.",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "318",
+      "CourseCode": "BKI000",
+      "CourseTitle": "Barnkultur I",
+      "CourseContent": "Barnkultur I består av följande delar:  <b>Delkurs 1. Barndom, barnsyn, barnkultur, 7,5 hp</b> Delkursen introducerar ämnet barnkultur och behandlar centrala begrepp som barnkultur och barndom. Kursen berör barndomens historia och kulturarv samt utforskar förhållandet mellan barnkultur och barnsyn i historisk kontext.  <b>Delkurs 2. Kultur för barn, 7,5 hp</b> Delkursen syftar till att ge kunskap om estetiska uttryck inom barnkultur. Fokus ligger på vuxenproducerad kultur för barn i såväl konstnärlig som marknadsorienterad bemärkelse. I delkursen analyseras och diskuteras estetiska uttryck såsom litteratur, scenkonst, film och tv, musik och visuell kultur för barn utifrån praktiska exempel. Kursen ger också insikt i olika innebörder av begreppet kultur.   <b>Delkurs 3. Kultur i barns vardagsliv, 7,5 hp</b> Barns lek, samspel och kamratkulturer problematiseras och diskuteras med utgångspunkt i den kultur som barn möter, använder och producerar i sin vardag, såsom dataspel, film och tv, sociala medier, musik och bild. Under delkursen möter du olika teoretiska perspektiv och praktiska exempel för att förstå och kunna analysera barns kulturella vardagsliv inom olika platser.  <b>Delkurs 4. Barnkultur som rättighet och skyldighet, 7,5 hp</b> Med utgångspunkt i kultur för, med och av barn studeras barns möten med kultur i offentliga miljöer såsom stadsrum, lekparker, bibliotek och museer samt via institutioner såsom skola, förskola, fritidshem och kulturskola. Vidare studeras hur barns lagstadgade rätt till kultur tillgodoses genom politik på nationell, regional och kommunal nivå samt vilka utmaningar denna rättighet möter i olika praktiker. Under kursen genomförs ett självständigt skriftligt arbete.",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "154",
+      "CourseCode": "NS0005",
+      "CourseTitle": "Svenska för internationella studenter och forskare, kurs 5",
+      "CourseContent": "Kursen vänder sig till internationella studenter och forskare vid Stockholms universitet som behöver kunna kommunicera på svenska och som vill förbättra sin muntliga och skriftliga kompetens och uttrycksförmåga. Studenten får öva sin förmåga att berätta, beskriva, sammanfatta, diskutera, utreda och argumentera i form av muntliga presentationer och olika skriftliga uppgifter. Uttal tränas med särskild tonvikt på prosodi. Hörförståelse tränas genom föreläsningar och diskussioner, nyheter och aktuella radio- och tv-program med standardspråk. Läsförståelse övas genom artiklar och rapporter som uttrycker attityder och åsikter om aktuella samhällsfrågor men också genom skönlitterära texter. Studenten övar att såväl muntligt som skriftligt utreda välkända ämnen, beskriva egna intressen och erfarenheter, förklara en ståndpunkt och ange för- och nackdelar med olika alternativ för att kunna samtala ledigt med modersmålstalare och delta i diskussioner samt för att kunna skriva informerande, utredande och argumenterande texter. I kursen tränas studenten i att tillämpa standardspråkets regler för grammatik, uttal och stavning.",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "165",
+      "CourseCode": "FR760Z",
+      "CourseTitle": "Postmoderna franska tänkare",
+      "CourseContent": "Kursen behandlar idéproduktion och centrala begrepp hos flera franskspråkiga tänkare som idag präglar det intellektuella landskapet i och utanför Frankrike (t.ex. Barthes, Foucault, Kristeva, Deleuze, Derrida, Onfray). Humaniora i ett disciplinöverskridande perspektiv berörs. Vid seminariediskussionerna tas ett urval av representativa texter i original och/eller i översättning upp till behandling.",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "318",
+      "CourseCode": "UB308Y",
+      "CourseTitle": "Förskoledidaktik med inriktning mot naturvetenskap och hållbar utveckling",
+      "CourseContent": "Kursen består av följande delar:   <i> Delkurs 1: Förskoledidaktiskt perspektiv på naturvetenskap och hållbarhetsfrågor, 8 hp</i> Delkursen ger en introduktion till ett utforskande arbetssätt i förskolan med utgångspunkt i ett projektinriktat arbete, estetiska uttrycksformer och utomhusdidaktiska aktiviteter. Delkursen behandlar: - pedagogisk dokumentation som redskap för att synliggöra barns tankar och idéer kring naturvetenskapliga fenomen och hållbarhetsfrågor, - den pedagogiska miljön och materialets betydelse för barns utforskande och meningsskapande med fokus på naturvetenskapliga fenomen och hållbarhetsfrågor, - kommunikation kring naturvetenskap och hållbarhetsfrågor med hjälp av estetiska uttryck, lek och digitala verktyg.  <i>Delkurs 2: Ämnesdidaktik, naturvetenskap, hållbarhetsfrågor i förskolan, 4 hp</i> Delkursen syftar till att ge kunskap om:  - grundläggande naturvetenskapliga begrepp, modeller och teorier med speciellt fokus på ekologi, kretslopp och hållbar utveckling, - grundläggande begrepp gällande kemiska processer och fysikaliska fenomen, - lärande för hållbar utveckling och olika former för deltagande, - utomhusdidaktiskt arbetssätt med ämnesfokus mot naturvetenskap.",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "314",
+      "CourseCode": "SU7234",
+      "CourseTitle": "Skolsocialt arbete och elevhälsa",
+      "CourseContent": "-Elevhälsan som verksamhetsområde och organisatorisk kontext för det skolsociala arbetet  -Den skolkurativa yrkesrollen och skolsocialt arbete i Sverige och internationellt  -Skolsociala problem med särskilt fokus på skolfrånvaro och kränkande behandling  -Skolans betydelse för och skolstöd till barn i socialt utsatta livssituationer  -Intern och extern samverkan utifrån en elevhälsokontext med särskilt fokus på barn i socialt utsatta livssituationer -Hälsofrämjande och förebyggande arbete med fokus på den psykosociala insatsen",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "154",
+      "CourseCode": "CT1005",
+      "CourseTitle": "Tvåspråkighet och tvåspråkig utveckling hos barn",
+      "CourseContent": "Kursen ger en orientering om tvåspråkig utveckling hos barn. Under kursen diskuteras likheter och skillnader mellan enspråkig och tvåspråkig utveckling. Vidare berörs frågor rörande kopplingen mellan tvåspråkig utveckling och kognition samt tvåspråkig utveckling över tid.  Dessa frågor diskuteras utifrån aktuella teorier och forskning om barns språkutveckling. Olika aspekter av barnets utveckling kommer att diskuteras i syfte att identifiera faktorer som påverkar språkutvecklingen. Fokus ligger huvudsakligen på psyko- och neurolingvistiska faktorer men även exempelvis språkstrukturella och sociala aspekter kommer att beröras.",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "306",
+      "CourseCode": "PEG100",
+      "CourseTitle": "Pedagogik I",
+      "CourseContent": "Kursen inrymmer fyra obligatoriska delkurser. Kursen inleds med delkursen Pedagogiska perspektiv på lärande och utveckling, 7,5 hp, därefter läses Socialisation och interaktion, 7,5 hp följt av Vetenskaplig teori och metod I, 7,5 hp och Delaktighet, identitet och makt 7,5 hp.   Delkurser:  1. <i> Pedagogiska perspektiv på lärande och utveckling, 7,5 hp </i>  I delkursen beskrivs och diskuteras uppfattningar om lärande, kunskap och förståelse, vad det är och hur det skapas. Detta görs med utgångspunkt i olika pedagogiska perspektiv och centrala teoribildningar som gör det möjligt att förstå och förklara lärande och utveckling inom vardagsliv, arbetsliv och utbildning. Utifrån olika perspektiv och teorier ställs frågor om hur vi kan förstå det mänskliga lärandets villkor, processer och utfall.  2.<i> Socialisation och interaktion, 7,5 hp</i>  Delkursen fokuserar på frågor om hur vi kan förstå mellanmänskligt samspel och hur människor formas till samhällsvarelser tillsammans med andra. Den problematiserar möjligheter och begränsningar för individers och gruppers formering utifrån individens egna handlingar och samhällets strukturer inom särskilda områden i samhället som tex utbildning. Begrepp som socialisation, interaktion, identitetsskapande och meningsskapande används för att analysera pedagogiska processer i vardagliga och formella sammanhang.  3. <i> Vetenskaplig teori och metod I, 7,5 hp </i>  I delkursen presenteras olika metodansatser inom samhällsvetenskaplig forskning samt vanligt förekommande datainsamlingstekniker inom forskningsområdet. Kursen introducerar även grundläggande kunskaper i vetenskapsteori, forskningsprocessen, vetenskapligt förhållningssätt och forskningsetiska aspekter. Här behandlas även frågor om vilken typ av kunskap som är möjlig att nå med hjälp av olika metodansatser. I kursen ingår att formulera forskningsfrågor samt att tillämpa kvantitativ ansats och kvantitativ analys genom att konstruera en enkät samt att bearbeta och analysera ett redan insamlat material.  4. <i> Delaktighet, identitet och makt , 7,5 hp </i>   Delkursen introducerar delaktighet, identitet och makt som teoretiska begrepp för att belysa konstruktion av normalitet och avvikelse som pedagogiskt fenomen, främst i samband med kategoriseringar av kön/genus, etnicitet, psykisk ohälsa och funktionsnedsättningar. Dessa centrala begrepp diskuteras utifrån ett socialkonstruktionistiskt perspektiv och med utgångspunkt i empiriska studier som bl.a. åskådliggör hur inklusions- och exklusionsprocesser upplevs och skapar villkor för individer och grupper i samhällen.",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "220",
+      "CourseCode": "JU889L",
+      "CourseTitle": "Statsrätt",
+      "CourseContent": "Statsrätt utgör en obligatorisk kurs inom ramen för Juristprogrammet och Filosofie kandidatexamen i rättsvetenskap vid Stockholms universitet. Tillsammans med kurserna Juridisk introduktionskurs och Europarätt fungerar den som en inledning till de kommande studierna på Juristprogrammet. I Statsrätt studeras reglerna rörande de högsta statsorganen, främst riksdag och regering. Förutom grunderna för det svenska statsskicket behandlas fri- och rättighetsregleringen samt reglerna rörande normgivningsmakten och tryck- och yttrandefrihetsrätten. Eftersom relationen mellan de högsta statsorganen och förvaltningsorganisationen utgör en del av den svenska statsrätten ges även en översikt över den svenska förvaltningen och förvaltningsrätten. Statsrätten studeras även i såväl ett europarättsligt som internationellt perspektiv.  Fokus i kursen ligger på att skapa förutsättningar för de färdigheter som krävs för att kunna inta ett analytiskt kritiskt perspektiv av det svenska statsskicket, av bestämmelserna om mänskliga fri- och rättigheter och av den svenska tryck- och yttrandefrihetsregleringen. Häri ingår kunskap och förmåga att kunna sätta de statsrättsliga bestämmelserna i deras respektive samhälleliga kontext och att förstå hur regelverket påverkar det omgivande samhället.",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "154",
+      "CourseCode": "CT1015",
+      "CourseTitle": "Språkinlärning och språkanvändning ur ett flerspråkigt perspektiv",
+      "CourseContent": "Kursen behandlar andraspråksinlärning och flerspråkig utveckling under olika betingelser, med utgångspunkt i såväl ett kognitivt som ett sociokulturellt perspektiv. Skillnader mellan första- och andraspråksutveckling och mellan barns och vuxnas andraspråksutveckling beaktas liksom modersmålets roll samt sociala och individuella skillnader. Vidare diskuteras språklig variation, flerspråkiga talares språkanvändning och attityder till språk.",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "106",
+      "CourseCode": "MVJRAP",
+      "CourseTitle": "Jazz, rock och annan populärmusik",
+      "CourseContent": "Kursen syftar till att ge grundläggande kunskap om olika aspekter av 1900-talets populärmusik, t.ex. avseende genrer, stilar och mediering.",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "220",
+      "CourseCode": "JU70FF",
+      "CourseTitle": "Etik för jurister",
+      "CourseContent": "Den övergripande målsättningen med kursen är att ge yrkesverksamma jurister och juris studerande på avancerad nivå en överblick över vissa centrala delar av ämnet etik och en ökad förståelse för det etiska arbetssättet och etikens funktion i samhället, men även som ett instrument för liksom en position i juristens praktiska arbete.  Kursen ger en etisk allmänbildning och orientering i yrkeslivet för jurister, och utgör samtidigt en ytterligare god grund för studier i juridik. Kursen inleds med en orientering i etikens principer och strukturer och grundläggande källor, med relevans för jurister.",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "323",
+      "CourseCode": "IB411N",
+      "CourseTitle": "Data- och systemvetenskap med affärssystem och tjänstedesign IV",
+      "CourseContent": "Kursen består av fyra obligatoriska delkurser inom data- och systemvetenskap (samtliga 7,5 högskolepoäng): 1) systemintegration av IT-baserade affärssystem; 2) affärssystem - design och arkitektur; 3) vetenskapligt skrivande; 4) processmodellering och design inom IT-området.  Systemintegration är en allt viktigare del i många ingenjörers vardag. Idag finns det nästan inga projekt vars system inte behöver interagera med andra system. De flesta företag har dessutom av historiska skäl flera system som inte går att samla på ett transparent sätt. Ett annat behov som blir allt vanligare är att företag behöver koppla ihop sina system med andra företags system. Målet med delkursen systemintegration av IT-baserade affärssystem är att ge grundläggande samt avancerade kunskaper om de begrepp, metoder och tekniker som behövs för att lösa systemintegrationsproblem. Dessutom ger delkursen en förståelse av de viktigaste utmaningarna idag inom systemintegration genom att ge studenten erfarenhet om integration av flera system mot affärssystem, tjänster, Internet och sociala nätverk.  Affärssystem (eng. Enterprise Resource Planning systems, ERP) är idag en viktig del av de IT system som används av företag. Affärssystem är i grunden standardsystem som behöver designas så att de kan anpassas till företagens behov. Anpassning sker genom att konfigurera affärssystemets befintliga standardfunktionalitet, samt vid behov lägga till ny funktionalitet genom anpassningar av användargränssnitt, integration med andra IT system mm. Konfigurering och anpassning kräver kännedom om affärssystemsmöjligheter att förbättra verksamheter, hur affärssystem påverkar andra IT system samt kunskap om affärssystems tekniska arkitektur. Delkursen affärssystem - design och arkitektur har fokus på att kunna designa nya lösningar genom att anpassa affärssystem.  På delkursen vetenskapligt skrivande lär sig studenten att skriva en vetenskaplig uppsats utifrån en tillhandahållen simulerad datainsamling med tillhörande beskrivning. Delkursen behandlar akademiskt språkbruk, berättartekniskt upplägg, grundläggande vetenskapliga forskningsstrategier och vedertagna referenssystem till källor.  Business Process Management Systems (BPMS) är informationssystem som syftar till att understödja en organisations affärsprocesser. Affärsprocesser beskriver en verksamhet som flöden av arbetsuppgifter, fördelningen av dessa arbetsuppgifter till olika resurser och anförskaffandet av nödvändig information för utförandet av enskilda uppgifter. Med andra ord, dessa system syftar till att stödja det administrativa arbetet i organisationer. Karakteristika för BPMS är att de är baserade på processmodeller (som vanligtvis är uppritade grafiskt). Delkursen processmodellering och design inom IT-området behandlar följande tre områden: modellering; analys och redesign; samt implementering.",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "130",
+      "CourseCode": "UM8033",
+      "CourseTitle": "Undervisning och utveckling",
+      "CourseContent": "a. Kursen omfattar flera delkurser. Gemensamt innehåll för hela kursen är:  Med utgångspunkt i tidigare studier i ämnesdidaktik samt utvärdering av skolverksamhet behandlas aspekter av pedagogisk utveckling. Utifrån utvärderingens betydelse för styrning och uppföljning av pedagogisk verksamhet belyses modeller, strategier samt ämnesdidaktiska aspekter som avser utvecklingsarbete i skola och undervisning. Grunderna för mångfalden i teorier, modeller och strategier berörs.  b. Kursen består av följande delar:  Del 1. Utvecklingsarbete (Development work), 2,5 hp  Samt en av följande delar beroende på ämneskombination:  Del 2. Teknikämnenas didaktik (Technical subject education), 5 hp Del 3. Naturvetenskapsämnenas didaktik (Science education), 5 hp Del 4. Matematikämnets didaktik (Mathematics education), 5 hp.  Del 1, Utvecklingsarbete (Development work), 2,5 hp:    Delkursen är av introducerande karaktär och syftar till att ge en överblick inom området skolutveckling som en betydande verksamhet inom skola och utbildning. Olika modeller och strategier för lokalt utvecklingsarbete och deras underliggande motiv behandlas.  Del 2, Teknikämnenas didaktik (Technical subject education), 5 hp:    Kursdelen är en fördjupning av hur ämnesdidaktiska teorier kan utformas i relation till elevers behov, aktuella styrdokument samt olika undervisningsresurser för undervisning i teknik i grundskolans åk 7-9 och gymnasieskolan. Kursdelen sätter särskilt fokus på undervisning om teknikämnets karaktär och särart, undersökande, utvecklande och problemlösande arbetssätt, kommunikativa, kulturella och värdemässiga aspekter på undervisning i teknik och elevers lärande.   Del 3, Naturvetenskapsämnenas didaktik (Science education), 5 hp:  Delkursen behandlar ämnesdidaktiska teorier om naturvetenskaplig medborgarutbildning i grundskolans årskurs 7-9 och gymnasieskolan. Kursdelen behandlar etik, argumentation, kritik och demokrati i undervisningen där naturvetenskap möter samhällsfrågor.  Delkursen behandlar hur undervisning, och speciellt naturvetenskapliga arbetssätt, till exempel laborationer, fältstudier, exkursioner och undersökningar, kan utformas utifrån forskning, teorier om elevers lärande och i relation till aktuella styrdokument.  Del 4, Matematikämnets didaktik (Mathematics education), 5 hp:   Delkursen behandlar ämnesdidaktiska teorier om och didaktiska modeller för hur elevers behov, samt normer och värderingar i matematikklassrummet påverkar planering och utformning av undervisning. Kursdelen behandlar etik, argumentation, kritik och demokrati i undervisningen där matematikundervisningen belyses utifrån en samhällelig och historisk kontext. Teoriers och modellers kunskapsteoretiska perspektiv berörs.",
+      "ILO-list-sv": []
+    },
+    {
+      "Department": "165",
+      "CourseCode": "LA7104",
+      "CourseTitle": "Genus och postkolonialism i Latinamerika",
+      "CourseContent": "Kursen belyser effekten av postkolonialt tänkande på aktuell latinamerikaforskning, med fokus på exempelvis teorier utvecklade inom ramen för den så kallade ras-klass-genusmatrisen. Kursen presenterar och diskuterar frågor som latinamerikansk teoretisering om kön, där ett centralt perspektiv syftar till att förklara och förstå komplexiteten hos kvinnors underordning i en region kännetecknad av historiskt rotade och ömsesidigt förstärkande strukturer av ojämlikhet. Kursen behandlar även specifika teman: våld mot kvinnor, sexuell och reproduktiv hälsa och rättigheter, feministisk aktivism, sociala konstruktioner av maskulinitet och HBTQ-perspektiv.",
+      "ILO-list-sv": []
+    }
+  ]
+}

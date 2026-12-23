@@ -10,7 +10,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 from config import *
 
 CSV_PATH = INTERIM_DIR / "SU_filtered.csv"
-OUTPUT_PATH = PROCESSED_DIR / "extracted.jsonl"
+OUTPUT_PATH = PROCESSED_DIR / "llm" / "extracted.jsonl"
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 print(f"using device: {device}")

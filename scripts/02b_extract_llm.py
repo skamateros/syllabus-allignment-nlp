@@ -7,7 +7,7 @@ import pandas as pd
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-from config import *
+from config import PROCESSED_DIR, INTERIM_DIR, MODEL_ID
 
 CSV_PATH = INTERIM_DIR / "SU_filtered.csv"
 OUTPUT_PATH = PROCESSED_DIR / "llm" / "extracted.jsonl"

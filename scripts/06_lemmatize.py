@@ -3,7 +3,7 @@ import stanza
 import nltk
 from torch.backends import mps
 
-from config import *
+from config import PROCESSED_DIR
 
 import argparse
 

@@ -1,7 +1,7 @@
 import pandas as pd
 import re
 
-from config import *
+from config import RAW_DIR, INTERIM_DIR
 
 def main():
 

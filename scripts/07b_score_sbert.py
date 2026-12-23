@@ -6,7 +6,7 @@ import torch
 
 from sentence_transformers import SentenceTransformer
 
-from config import *
+from config import PROCESSED_DIR
 
 import argparse
 

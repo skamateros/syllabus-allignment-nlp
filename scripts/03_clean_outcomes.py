@@ -1,7 +1,7 @@
 import json
 import pandas as pd
 
-from config import *
+from config import PROCESSED_DIR
 
 import argparse
 

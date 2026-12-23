@@ -1,7 +1,7 @@
 import csv
 import json
 
-from config import *
+from config import INTERIM_DIR, PROCESSED_DIR
 
 import argparse
 

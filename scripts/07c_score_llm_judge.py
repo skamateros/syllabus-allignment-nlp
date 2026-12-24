@@ -7,7 +7,7 @@ import argparse
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-from config import *
+from config import PROCESSED_DIR, JUDGE_MODEL_ID, JUDGE_SYSTEM_PROMPT
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--extraction", required=True, choices=['llm', 'heuristic'])
@@ -27,23 +27,9 @@ tokenizer = AutoTokenizer.from_pretrained(JUDGE_MODEL_ID)
 model = AutoModelForCausalLM.from_pretrained(JUDGE_MODEL_ID, torch_dtype=torch.float16)
 model.to(device)
 
-SYSTEM_PROMPT = """You are a human evaluator of university course syllabi. \
-Your job is to assess the extent to which each learning outcome aligns with \
-the course contents.
-
-Rules:
-- Use a three-point scale (0, 1, 2) based on the following criteria:
-0. No alignment between the learning outcome and the course content.
-1. Partial or implicit alignment between the learning outcome and the course content.
-2. Full and explicit alignment between the learning outcome and the course content.
-- Do not assign any numbers outside of that range.
-
-Respond with JSON only, in exactly this format:
-{"score": 1}"""
-
 def score_outcome(text):
     messages = [
-            {"role": "system", "content": SYSTEM_PROMPT},
+            {"role": "system", "content": JUDGE_SYSTEM_PROMPT},
             {"role": "user", "content": text},
         ]
     prompt = tokenizer.apply_chat_template(

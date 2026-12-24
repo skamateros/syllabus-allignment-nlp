@@ -7,7 +7,7 @@ import pandas as pd
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-from config import PROCESSED_DIR, INTERIM_DIR, MODEL_ID
+from config import PROCESSED_DIR, INTERIM_DIR, MODEL_ID, EXTRACTION_SYSTEM_PROMPT
 
 CSV_PATH = INTERIM_DIR / "SU_filtered.csv"
 OUTPUT_PATH = PROCESSED_DIR / "llm" / "extracted.jsonl"
@@ -19,23 +19,9 @@ tokenizer = AutoTokenizer.from_pretrained(MODEL_ID)
 model = AutoModelForCausalLM.from_pretrained(MODEL_ID, torch_dtype=torch.float16)
 model.to(device)
 
-SYSTEM_PROMPT = """You split the learning outcomes section of a university \
-course syllabus into individual learning outcomes.
-
-Rules:
-- Copy each outcome exactly as written. Do not paraphrase, translate, correct, \
-shorten or merge outcomes.
-- Keep the original language of the text.
-- Remove only list markers such as numbers, letters and bullets.
-- Do not include introductory sentences as outcomes.
-- If the text contains no learning outcomes, return an empty list.
-
-Respond with JSON only, in exactly this format:
-{"outcomes": ["first outcome", "second outcome"]}"""
-
 def extract_outcomes(text):
     messages = [
-        {"role": "system", "content": SYSTEM_PROMPT},
+        {"role": "system", "content": EXTRACTION_SYSTEM_PROMPT},
         {"role": "user", "content": text},
     ]
     prompt = tokenizer.apply_chat_template(
